@@ -1,15 +1,33 @@
 {
   "edition": "朝刊",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "time": "16:01",
+      "time": "08:07",
       "category": "知っておくこと",
-      "title": "freeeが「AI勤怠リスク」機能を提供開始",
-      "source": "digitalpr.jp",
-      "url": "https://digitalpr.jp/r/148711",
-      "teaser": "約720万件の勤怠データをAIで分析し、長時間・深夜労働の増加から離職リスクを自動検知。MFクラウド勤怠Plusにはまだ同等機能がなく、競合動向として押さえておきたい。",
-      "thumb": "https://digitalpr.jp/simg/2693/148711/715_400_202611171721566afc0ea4ea21c.png"
+      "title": "三井住友カード「Trunkビジネス」提携、MFも追随 — freeeとの比較材料に",
+      "source": "biz.moneyforward.com",
+      "url": "https://biz.moneyforward.com/support/account/news/new-feature/20261119.html",
+      "teaser": "MFクラウド会計が三井住友カード「Trunkビジネス」とのAPI連携を開始。freeeも11/24付で同カード連携を発表済みなので、「MFはどうなんですか」と聞かれても連携済み・むしろ先行と答えられる。",
+      "thumb": null
+    },
+    {
+      "time": "08:07",
+      "category": "AI企業ウォッチ",
+      "title": "Anthropicが Claude Platform の Enterprise Analytics 集計バグを修正、Frontier Safeguardsをベータ公開",
+      "source": "platform.claude.com",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "teaser": "Web検索・コネクタ利用件数の集計漏れを修正、Enterprise Frontier Safeguardsがベータで提供開始。",
+      "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
+    },
+    {
+      "time": "08:07",
+      "category": "AI企業ウォッチ",
+      "title": "Anthropicが Claude Platform のセッション集計ルールを変更（Bash実行・ファイル編集で1セッションと計上）",
+      "source": "platform.claude.com",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "teaser": "ChatとCoworkの統合チャットで、UTC日内のBash実行・ファイル編集を1セッションとして数える新ルールを段階適用。",
+      "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
     }
   ]
 }

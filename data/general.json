@@ -1,92 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29 16:02",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 08:08",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "12:36",
+      "time": "05:00",
+      "category": "社会",
+      "title": "宮城２遺体、誘拐容疑の男は高１女子のＳＮＳ投稿見て接触…周囲に見られないメッセージ機能でやり取り",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EblRVZHh0c0xpYV9jOXJvVXBDY3VHXzJYWkM4MnVBbl9ONG9kaFdCOEE5enp0WE5JY2hLYkozcWlqbEczQy1rX2V6Rk1vUlQxVG9VVWdBeVVOamVUTzJlRmFJSWdPdw?oc=5"
+    },
+    {
+      "time": "05:00",
+      "category": "国際",
+      "title": "ネタニヤフ氏が野党に大連立提案、条件は「首相の輪番制」…アイゼンコット氏は「２４時間で見極める」",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85MEo2UmZTQXFNcFRqaTUtMXctRDJqeW10YlRBLXJZS2d0Q1FsVkU0Z2dNQnBzZDlvY3h5SjZmbi00NUdWVExRMnRfNmd6enZjWTRzdVlJS25kRlhaeEo2UHBB?oc=5"
+    },
+    {
+      "time": "11/29 22:47",
+      "category": "総合",
+      "title": "三軒茶屋駅の男性死亡 逃走の男が出頭、逮捕「亡くなったとニュースで知り交番に来た」",
+      "source": "産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcmxrSjNRNzI5RnBwLVBiS092cHRJX0tmaU56dk9YcWhkLV95S244NUY1OE5vSTgzSFk5NG85R1JreTd3MkxZTUF0LXhrTFF3QnJxdXV6clFGZTVoZ0NkUV9sZ25TVjU5ZTVjWHA0SktRZmE1YVE?oc=5"
+    },
+    {
+      "time": "11/29 21:13",
+      "category": "総合",
+      "title": "朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FdEQwWnZ4Z3Fqc2xUX0h0b3FlV0dBNk1URGN3cnhRQUJfVy16Q19lTVMtOWc1OU1TSk1hcGNOS3VJUkloVWhaV0hSODFTZDlXZ0VYeXhiOW1RZmI3dVA2blE0VnAzZw?oc=5"
+    },
+    {
+      "time": "11/29 20:50",
+      "category": "国際",
+      "title": "イランが米軍基地攻撃に「スターリンク」利用か イーロン・マスク氏が怒り＆不満も 米紙報道",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNDkxUmJadEVScC01eVJqd3l4RHAwdzBfQVE4UktwejQxNkY2aEpkZTlsdzYtTndrZU50UmZFWF85RzJGRXdBZGUyT3hWVEtTTnAtREk2Wks0WnNiN3k2bzVlNDZ4MnIwb0h5elZVV25Cd2w2Nk1nd2RkWU5RN00?oc=5"
+    },
+    {
+      "time": "11/29 18:51",
+      "category": "総合",
+      "title": "台湾の統一地方選 与党、全体得票率で逆転「上げ潮」 野党は総統選候補選び混沌（産経新聞）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZHh1X00zNVhrUEVqVDJDVE9MTXg3ZFBLa2RjYm9CQlYzMW5KUW9kWjRiM2FVelVmMm9udktHRVNZZHZMYjdGcVdaOUxsY2FxR2Vhai1telc4Unh0Mmxzd003RjNmRTVBNU1vemZkZzN0NFVxaEZDSVMtcDNXUGc?oc=5"
+    },
+    {
+      "time": "11/29 12:43",
+      "category": "総合",
+      "title": "組閣難航で窮地のネタニヤフ氏、首相輪番制を提案",
+      "source": "CNN.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9weTl2UTNwaUlnNWNVR3RlU1B0enkxYTBwdkhNdmM0bXJIV1lka0JLZXk2b3dEaFlFRTU1Z2Z2b0NCOVliNnhZY2diM2hTc203d0hB?oc=5"
+    },
+    {
+      "time": "11/29 12:36",
       "category": "科学",
       "title": "AIが解いてはいけない数学の難問──人類を待ち受ける「地獄の門」（ニューズウィーク日本版）",
       "source": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0d2x4Q0tRY1pxQjZlNDdYU2JFTG5iTWgzaWtOaVVmLWk4LTNLRmVRalRVVUsxTDRDY3ZneGRGNjhMaGIwdWI5ZmFFSG9ob0tyUlpZc0djeWpWOGN3SDI3MFRENlFLVWlOY2VTMV90dlhrWTFtZUd1Tm5zNHlJS2c?oc=5"
     },
     {
-      "time": "12:25",
-      "category": "総合",
-      "title": "「統一」は止められないと中国政府、台湾選挙の結果受け",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qb2ZNdGFZYkhIOVlGT1RzTm9ld2FCUnJ4Z1VIMk8zdENFalZDWnhFaGR2RDZJX2NlX2NVa05HZXpoUXcwbGNRdmduOEtfcWwx?oc=5"
-    },
-    {
-      "time": "12:11",
-      "category": "社会",
-      "title": "三軒茶屋駅の連絡通路で５６歳の男性会社員が男に殴られ死亡、肩がぶつかりトラブルか",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbWJLaVRkRUxnVzhqOU5BN1VoS2tQTWVZSGw1WmVfME5MajBtUU42MGxOMGt5aUJqQXNzS1dzOG1pcHpFT3p1bTJkQnBBWUFVZ2dqVnF5SmdtSHF1bC1HNFFxdVZSdw?oc=5"
-    },
-    {
-      "time": "12:02",
-      "category": "社会",
-      "title": "宮城で発見の2遺体、一部が白骨化 女子高校生誘拐容疑で男逮捕 若い女性の出入りも目撃",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ya3IzN2pPOUpPTFRPUVhzV2dnQVQwMDhLU0xhYlBXSzdjSGtOTEVNLXRiVmNrZkVKaGtxdS10MUZfYkdJX1NRUlVULUpNSkRrZE9PVG9jV05nd0JvcFIxSHVTd0Zadmc5MlNEZzljSHNxcmRNeE9xRTEyMEgzNHc?oc=5"
-    },
-    {
-      "time": "10:33",
-      "category": "総合",
-      "title": "イラン、米軍への報復作戦に「スターリンク」利用か…市民の端末を押収し軍事転用した可能性",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWQnNDd0pKekV3dVhRVVFIRDh2bGJuZndkdVlrTy1GZS01Z2NhN1JnY3NLaHVwaXdrMXhQOWN0WVVkQ3BXX2hKY21OeVJRTi1jOTczdEtDbFNJeXBiRXN1U25B?oc=5"
-    },
-    {
-      "time": "08:00",
-      "category": "経済",
-      "title": "グランドオープン後初の週末、大入り イオンモール伊達:地域ニュース",
-      "source": "福島民友新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TnlDYW1VN1BLNnEwMEpTbVUtWmhGMWFYWkhta0NLS0N6bl9FUHVIaUJ3LVRxTU9tb3U5MmpIUHVjMjA3LTFNN3RDOENaelNYZkgybFBSbzVIQTlRVGRrQzFuYUlNTlVf?oc=5"
-    },
-    {
-      "time": "07:30",
+      "time": "11/29 10:01",
       "category": "テック",
-      "title": "19時間超「ドパガキですね」 脱“スマホ依存”グッズ人気 利用時間増加中…6割以上が「スマホ疲れ」（STVニュース北海道）",
+      "title": "「超知能AIが誕生すれば99.99％の確率で人類は滅ぶ」 20歳の現役東大生がAIの開発停止を訴える切実な理由（デイリー新潮）",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oenRpV29IVEFPUlJ1WXVmenV5a3Z2eTBJVWZTSVJfQWZETXlZb2NaakRWNWFRakxXVTlIWWZiVkxhS2EwQW9mMTFDS3BESm9aVjM3d0RTSUF0TnV2UnlaZC1KbUFPMk9IQmNqQXAyeGUzczN0c2w1dzBCa1hGVWs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxMHJaQ2p1ajhtajRCdlBVZVhnMlNTUTRJRGI4cHc4bGhvNDZEOW9VNHd1V0V5b0ZNWERkMVNzWW56d1JsT1lrWTA0eC1QekRSeGNiMFpJcHZaSU83MnBKald4SXRCVzlDQnVlREMzM3JQSnF0TEwtTmhWWFJlelE?oc=5"
     },
     {
-      "time": "06:00",
-      "category": "経済",
-      "title": "日経平均株価が1日に4ケタ動く中､改めて考えてみる〈株式市場の真実〉…アルゴリズム取引とコバンザメ投資家の賭場で",
-      "source": "東洋経済オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUzdqenpIa2JjbzlqWS1wVG5PY1RjMHIwdWlUbHljd2k3NFZZYzVrVjFpaU4xaThXRWMwUHE2ZG9WeUItdWY4NHo5VXpXRXpURnhGSVlTQW5IN2c?oc=5"
-    },
-    {
-      "time": "05:24",
-      "category": "総合",
-      "title": "イスラエル・ネタニヤフ首相 野党党首に連立政権を提案 “首相交代制”案も",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rRXVhMG90Tk9Fb3BSQzR5RENWOUItdndCVFJIajh4UzYxM2tjUTRPTGpaWlBNSUlJTU9tVnFsMXJVY0U3YlJEOXVsNVNTVmJXTDJkNFFtdw?oc=5"
-    },
-    {
-      "time": "05:00",
+      "time": "11/29 09:00",
       "category": "テック",
-      "title": "脱原発、ドイツのメルツ首相「重大な戦略的失敗」…イタリアでは暖房費が月１０万５５００円も（読売新聞オンライン）",
+      "title": "「ドパガキ」を叱る資格ある？「何より私自身が“ドパ親”」スマホ漬けの大人たち…「スマホ2時間条例」を制定した市の調査で明らかになった親の実態（集英社オンライン）",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ibmJyeDA3cHBRcjNld3BQX2RoNjNIY0lsNEJnNXJDRjhpbzJuQlVOYXBOdmFMVFo1aVN1V181VXFVd3FmUU5DbFFTOVFleEdyRlM3Ty14VFNNY2ZpQUtIVktvR0ZibUQxMjdrNktmMDhJb2pmWmJkSU1BWkZtQWs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3clNkbVo1amJiQkgyRERHVGZDZjQ2cmluWWhuU3FvQ3F1TXpWcnhESE9Gc3BaSmtEbjNNZktjVlJPekdJWmdiWGExS3FJTEFXcjNidkNxNVJLLUZmSEVobUc5Z1VCblV1RzVfcjBtNWFXYXlKQnF4WlVqZVpHcDQ?oc=5"
     },
     {
-      "time": "11/28 23:09",
-      "category": "国際",
-      "title": "アフガン東部の鉱山開発会社で爆発 子ども7人死亡 90人超けが",
+      "time": "11/28 13:55",
+      "category": "経済",
+      "title": "オープンAIがアップルを提訴 開発競争を背景に対立深まる | NHKニュース | ＡＩ・ネット・ＩＴ、アメリカ",
       "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iUmpZWHJCZGZnMVdiZEh5MEUxX29qVkZVZ2p6Qm1mV05iSDMwbVd2c1d0dmtSMW00Y2FZWUhpejg3ZFNha1FKZU9RVmpCdEluanFtUGdKQXRVOTU5Vksw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfYjZxanBYT2ZDNHMzVGRLR1l4LUk3VnROdmdHS0RUTF9IekJIM1dLeW5SYTNhZ1cxRjV0eG1HVlJIWWtGN0xKR2FocGNOanV6cmFNYzBfMzRnOU13YWNF?oc=5"
     },
     {
-      "time": "11/28 20:00",
-      "category": "総合",
-      "title": "【続報】数日前、宮城・大河原の容疑者宅に神奈川県警パトカー7,8台＜宮城・七ケ宿に2遺体＞",
-      "source": "河北新報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzlUdF9sSGVHWDFxX25oeU84NUx0cDBZUlQxdkN0d2I0VUtPOXF1MHJ5am1iZUpWZHZWYUpUUFZnY045YjlNMzltZ29xTE1OY3JnckVSTENWNkU?oc=5"
+      "time": "11/28 13:46",
+      "category": "経済",
+      "title": "米ユナイテッド・フィデリティ銀が破綻、2年超で最大規模",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmRRTnh5Zk1NWG4wTEdleDB2ZlBJT0I0OGdvaDBRYWNQWG80UEc0M3k4OTdLSm8xbTgtS0xPakxSQmxKOWRyTHpQWXJpM2ZRVEdvYS1wYmtXYi1NX01QdFRzYjBLRVQwc3lzTVJRX0x5cExmbHBDS2duQ01iZFZ2ZWpCcGVIeDJwRFlFS1ZQbGp0dw?oc=5"
     }
   ]
 }
