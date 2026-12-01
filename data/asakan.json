@@ -1,24 +1,5 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-01",
-  "items": [
-    {
-      "time": "06:03",
-      "category": "AI企業ウォッチ",
-      "title": "Claude PlatformでSonnet 4.5がAPI提供終了、移行先はSonnet 5.5",
-      "source": "platform.claude.com",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "teaser": "自作ツールでモデルIDをピン留めしている箇所があれば、今日から動かなくなる。",
-      "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
-    },
-    {
-      "time": "06:03",
-      "category": "AI企業ウォッチ",
-      "title": "Claude PlatformにEnterprise Analytics API（projects）ベータ、Compliance APIもprojects対応に拡大",
-      "source": "platform.claude.com",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "teaser": "project単位の日次利用量が取得可能になり、Compliance APIの監査対象もprojects機能まで拡大された。",
-      "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
-    }
-  ]
+  "date": "2026-12-02",
+  "items": []
 }
