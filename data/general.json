@@ -1,50 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02 08:11",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 08:26",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "00:54",
-      "category": "社会",
-      "title": "“死にたい人募る”SNSに応答か 宮城・女子高校生ら2人の遺体（FNNプライムオンライン（フジテレビ系））",
+      "time": "07:30",
+      "category": "経済",
+      "title": "【追悼ウォーレン・バフェット】オマハの賢人が「25兆円の富」を築く原動力となった10社",
+      "source": "Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rOHZfMDZScGtjMTlSb0V3SnpBYzdYUG9nM2pVQ2dZRVJmTHJYdnRuREJHdXNkNkdmTF85R0dQWFRQMXgzVDQxOXpxY1JqVHc0c3ZVUEYxa1JEUQ?oc=5"
+    },
+    {
+      "time": "06:54",
+      "category": "科学",
+      "title": "高3秋の模試で「数学4点」でも東大現役合格、そもそも志望校ですらなかった地方公立高の女子学生が“逆転”できた意外な勝因",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOcjUxQUEtUXFDdXpwX0h0MjBfOVNBT0NaUmoxSE5vc2FBOFY0X3dfUEtRTlpwcTh2dF9jNC1kZjR1LWhJbURfeC13dS1qZEFJb0tGNUVaLUN1aTVPT25CTHEzUHFGZEMxLVZ0am9hSUYxeXFvNi1aYldORVN2aEU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mMDFDem1WbThDZzItVDhrSkhQQ1BkXzdqdG96QkFOMjFjTDN1M2ZsOWZvOWNZMURDX3Q4dHozWk5OandXcXNGZWg3dXFPcmk1R1F0SkZRS1VmSjE2UE9wZTVDMmM0blB2cDc2ZF9PYkh4Q2lZSkRWYTREa014TVE?oc=5"
     },
     {
-      "time": "12/1 23:20",
-      "category": "総合",
-      "title": "宮城の山林２遺体、女子高生のスマホ電源切られたか…位置情報確認できず容疑者「車で自宅まで一緒に行った」",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnY1U1czMyZFg2V1l1eG85WGdxVU9KNkNsMUE1NHF6c29IbW95ZkRYSDg2VkdzVHVLelhSZFZrUURpeE1NYl9YeFA5RGpkQXlLTldmY3htWVZpamdPLVlZeWVvWFQ2MXlvdGx3QW9Gblh3UQ?oc=5"
-    },
-    {
-      "time": "12/1 19:33",
-      "category": "総合",
-      "title": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
-      "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RM2ZNSlF3TUJiYWVSZmxFUkZGNVBtWGNQQXlOc0lCOVFrZm1MOElWVFRGSHh4bmtZazh6WXUzTi0xZm1wa3M3REdEOXQ5d2JJN1psYUxnQWwyMVk4TVBF?oc=5"
-    },
-    {
-      "time": "12/1 18:39",
-      "category": "社会",
-      "title": "馬喰町駅突き落とし死亡事件で逮捕の男「ホームドアない駅選んだ」…新日本橋駅では乗客多くて降りられず",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QMkQ3UV9TM3hFS3pHY3VuNWE2RmNoNkdYdEdKWmFNZFBVQUctNWV3ZXphb0p3aEdRTEpOX0QwYnZVMVI3ZHphR3I3b0t0Z1RPX0JTbG9nUXJVeXFvVUEzNXd4WWJfZVpMRVB2Z0pXV0wzdw?oc=5"
-    },
-    {
-      "time": "12/1 18:02",
-      "category": "総合",
-      "title": "「書道」無形文化遺産に登録決定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXVVFfakpNUzBUWUpraG1TRWZfNnp4Wmw1dndrbUF0U3NiU05fM0pBcmZzYUhXSXJyR1pFZ3N6U2oxdHU3SkNvQk0tR0FyLXB3?oc=5"
-    },
-    {
-      "time": "12/1 12:45",
-      "category": "総合",
-      "title": "日本版DBS、脆弱性受けシステム作り直し 中司氏「混乱を最小限に」",
+      "time": "06:47",
+      "category": "経済",
+      "title": "NVIDIA疑惑、米上院が17日にラトニック商務長官を聴取へ",
       "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJNENMcGNUSkpIWEE1N0p1LUtOVjVkTmJJREhiSmlCSTk0V09HNU1Uck1Jcy1Oa3NHQTNkUU5QUXlkT2doMGJVTTFSc3lvdXZMb0s1RjFQek9BNVBfWGZUcGhOa2RqTE1JWktuXw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsdVFVMUJMZXV3Z2tCaU5XVXBGejU4NEhITXZkVGliMzk5M1dyZlBIWXdSbVFuWFhZaFlNeEREdGhNVUtxSEZpam1CbzdhRjZYSXVYWUZkS3VqS3oyZzNIUHNKTGRCQjlVQ2V0Ug?oc=5"
+    },
+    {
+      "time": "06:10",
+      "category": "国際",
+      "title": "ルビオ氏、ウクライナ戦域の拡大を警告 「想像を絶するほどの危険」",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pR0w2R2liWmszb05ydGVJaTc3Wm11cUlTSXRiYXhYT1ZaeFRDM0VsdXY5ZkxyMi1YQnpSaVJnWEZ2VFJBTmxmNkZxUmE3WGFGY0psMy04d1JkQjVnaWg3VVZxMWtLNmZETXh0bw?oc=5"
+    },
+    {
+      "time": "05:22",
+      "category": "社会",
+      "title": "安住アナがピシャリ！ 馬喰町駅事件で〝ホームドア論争〟回避したＴＢＳ番組に賛辞の声（東スポWEB）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wNTFNRlNXQWd6OFZYNW92MV9SNmNfTVhpaThXTGZFR0N2M3oyTk93UlRBOGNLd1ozNzVLRmpBSUx3el9OVFZic1ZQSXIzc2k1eUh6M3Z3d3ROWFZOY3NGek1RZ3lGZmxJdVVSSVZtNERUWnRjbXpJRFl5UklMOEk?oc=5"
+    },
+    {
+      "time": "01:32",
+      "category": "経済",
+      "title": "再び160円台！高市政権の息の根を止める円安。積極財政を転換し、レパトリ減税、海外企業誘致を実施せよ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ05ER0FnMVloNGFiUjBNc2JTM2V0R3pKR3lSVDByckVXb0FtOWd4Z1hLaDduNm9TUWp5M01JOXVtQjNuekhHWW5Mb0dIMWFYQTV5dkJoRUVLOGhUMXhzN2lOajdTdU5ocGQ5VC1Ud19ON3hxUlVRb0pDUzRIN0tpclFBRDJick1i?oc=5"
+    },
+    {
+      "time": "12/2 23:59",
+      "category": "総合",
+      "title": "トクリュウ凶悪犯罪の先例「深刻な被害と脅威」、検察側「類を見ない事件」…ルフィ指示役に死刑求刑",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTUJUbnJUUjFQMTFtbFVsZVJjTTVibzcwTTl0YjNpclMwRjltVWFkLW5acFVub0g2LURacjJLRXQwbkJLcjFtOTFWQThHcDI0ZVl1bDhkMzV1OEtCanhKNVB2MGh2dw?oc=5"
+    },
+    {
+      "time": "12/2 22:39",
+      "category": "総合",
+      "title": "関文科相に辞任要求 維新・馬場氏：時事ドットコム",
+      "source": "時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FRmRDUGhqSlFJS2VYTGNtbEI3THZhdzBadC1nNEhSR3FLd3U0OW0wTGMtU2puLWN4NEN1OGZjQUlFdHpuZV9xSVcyVXVNZE9sQmVJc2VLZEZ1SE5LTC1uZV9iTQ?oc=5"
+    },
+    {
+      "time": "12/2 22:30",
+      "category": "国際",
+      "title": "金正恩氏とお茶飲みながら会談した習近平主席、「親密ぶり」強調…米露首脳と同等の扱い",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UDloNEVpZUo3YmE4UmhDck02UmV6OWJWdDM0VUtWOVJnLVZhOUo2ck5PX1RVTktpY1VNQ0JFSGlPMUVDWGYtQ2sxbDhlUUowMG9OTURkdTByQ0M5R0JTQU5B?oc=5"
+    },
+    {
+      "time": "12/2 20:58",
+      "category": "総合",
+      "title": "公明・岡本代表「ホームドアがあったら…」 JR馬喰町駅の事件受け早期設置の必要性示す",
+      "source": "産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84RlV6MGhEcnVFYndjb0lFcjE4MmxSYjNRVVdZc3RvNGNrUEpUczJwRmpUWHZwdEUyNVNnRVd6TC1jOWd3QXRsY3NLY1c4NW1XelhJcDVMR1YxcEoxd1BjUzhabjFKbkdyOG1TaHNjRHdtaGVBVFE?oc=5"
+    },
+    {
+      "time": "12/2 20:33",
+      "category": "総合",
+      "title": "ウクライナの戦火「他国に広がる恐れ」 アメリカ・ルビオ国務長官が警鐘（FNNプライムオンライン（フジテレビ系））",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52WUZGcW5lY2RXeE5qVkZVNkFsb2wyX2ljaUthWUhmLV9YcXJNNzFKNmZ2MnR3WTNvbVB3NUlPajdSX2lWb25TYmQ5TlRqNXp5X2UtN3FfcnFQX0pCUEhSN3pZclBHdlhHUTlvRm5PRnN0NkVaMmlwZ2s2MDR3THc?oc=5"
+    },
+    {
+      "time": "12/2 19:25",
+      "category": "テック",
+      "title": "国道にネコ6匹を置き去りに 現場では約30匹保護 防犯カメラが捉えた瞬間…「動物を捨てるのは犯罪」保護団体が刑事告発 鹿児島（MBC南日本放送）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wT3hpeFI5bTB2alpQY0ZrRk1NbDZNR19wcTRFc2JkY1ljUmVlcmczNTFvWWpiSW0yQkVZRUtQM1ZrSDk0WDRRRUhJZHNqdXl6b2YxZ2l2dVM1eUIyRFB0d00wdDZIOGRNQVNkOElISmtUZU1wZ25TdDhOd0stUlU?oc=5"
     }
   ]
 }
