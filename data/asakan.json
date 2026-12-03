@@ -1,33 +1,42 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "time": "08:23",
+      "time": "08:26",
       "category": "知っておくこと",
-      "title": "ISZ GROUP、「ISZ仕訳AI」を発表 会話で記帳から法人税申告まで自動生成",
-      "source": "prtimes.jp",
-      "url": "https://prtimes.jp/main/html/rd/p/000000001.000188775.html",
-      "teaser": "完全自動の「会話→記帳→税務申告」AIが出てきた。MFの\"人が握る\"設計との対比材料になる",
-      "thumb": "https://prcdn.freetls.fastly.net/release_image/188775/1/188775-1-cdae52cd04aa2eceeea22ca318096ac3-1920x1080.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+      "title": "MFクラウド会計、JIIMA「デジタルシームレスソフト法的要件認証」を取得",
+      "source": "corp.moneyforward.com",
+      "url": "https://corp.moneyforward.com/news/release/service/20261203-mf-press-1/",
+      "teaser": "MFクラウド会計がJIIMAの法的要件認証を取得。電帳法対応の説明に第三者認証という根拠が増えた。",
+      "thumb": "https://images.microcms-assets.io/assets/cdc7a580da2448369bcc9e8c43e3c265/55b3760784dd4926a22708f0ffb9c110/mfcloud_jiima_main.png"
     },
     {
-      "time": "08:23",
-      "category": "AI企業ウォッチ",
-      "title": "Google、Gemini 4 Live / Live Translateをリリース",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
-      "teaser": "リアルタイム対話と背面推論を1エンドポイントに統合、70言語超の音声対音声翻訳も専用モデルで提供",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+      "time": "08:26",
+      "category": "知っておくこと",
+      "title": "KPMGコンサルティング、データ管理・保護リスク診断支援サービスを開始",
+      "source": "kpmg.com",
+      "url": "https://kpmg.com/jp/ja/media/press-releases/2026/12/kc-datasecurity-check.html",
+      "teaser": "KPMGがデータ管理リスクを診断し改善支援する新サービス。データ移行の品質保証と同じ論点を商品化した形。",
+      "thumb": "https://assets.kpmg.com/is/image/kpmgcloud/jp-kc-datasecurity-check"
     },
     {
-      "time": "08:23",
-      "category": "AI企業ウォッチ",
-      "title": "Google、Gemini 2.5 Pro/Flashの自動振替とGemini 4 Carbon/Argonの紹介価格終了を発表",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
-      "teaser": "12/1から2.5系は新モデルへ自動振替、Carbon/Argonは標準価格（入力$4/出力$20 per 1M）に移行",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+      "time": "08:26",
+      "category": "知っておくこと",
+      "title": "KPMGジャパン、「AIエージェント統合管理ソリューション」の提供を開始",
+      "source": "kpmg.com",
+      "url": "https://kpmg.com/jp/ja/media/press-releases/2026/11/ai-agent-management.html",
+      "teaser": "KPMGがAIエージェントのリスク・コストを統合管理するソリューションを開始。制御機能の不足を外部統制で補う発想。",
+      "thumb": "https://assets.kpmg.com/is/image/kpmgcloud/jp-pr-microphone-2"
+    },
+    {
+      "time": "08:26",
+      "category": "知っておくこと",
+      "title": "全社員のFDE化を目指す--DXCテクノロジーがAIビジネス戦略を説明",
+      "source": "news.yahoo.co.jp",
+      "url": "https://news.yahoo.co.jp/articles/7393413fd537343ce644af3073ec89d14b6e2d6d",
+      "teaser": "DXCが全社員のFDE化を掲げ、Anthropic連携基盤「DXC OASIS」を説明。日本企業のAI活用による技術負債削減期待は世界平均の1/3。",
+      "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-35255724-zdnet-000-1-view.jpg?exp=10800"
     }
   ]
 }
