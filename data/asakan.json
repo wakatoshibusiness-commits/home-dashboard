@@ -1,96 +1,15 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "OpenAIが旧モデル（gpt-5系・o3系）を12/11に廃止、後継はgpt-6.2-sol/gpt-6.1-terra/gpt-6-luna",
-      "source": "developers.openai.com",
-      "url": "https://developers.openai.com/api/docs/deprecations",
-      "teaser": "自動化ツールでgpt-5/o3系を直接指定している箇所があれば年内に差し替えが必要。12/15からセルフサービスのファインチューニングも制限される。",
-      "thumb": "https://developers.openai.com/og/api/docs/deprecations.png"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "Googleが Gemini 4系の暗黙キャッシュをSSDで最大12時間保持（追加料金なし）に変更",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog#12-04-2026",
-      "teaser": "長文プロンプトを使う自作ツールのキャッシュ戦略・コスト設計に関わる変更。",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "ClaudeのInference hooksで、アップロード済みファイルを保存前に確認できるように（ベータ）",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
-      "teaser": "エンタープライズ向けファイル検疫機能。セキュリティ要件の強いクライアント案件での導入材料になる。",
-      "thumb": "https://assets.claude.com/6583ba20f1c11d0bf20fcf6ad94126102e918fd3.png?rect=0%2C72%2C3840%2C2016&amp;w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "ClaudeがMicrosoft Purviewの機密ラベルによるファイル・メールのブロックをGA化",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
-      "teaser": "M365連携時の情報漏洩対策がGA。コンプラ重視のクライアントへの説明材料になりうる。",
-      "thumb": "https://assets.claude.com/7c4499df735787e1f93bcf032bfb5bd23ffab9b2.png?rect=0%2C48%2C2560%2C1344&amp;w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "Claudeが組織単位でモバイルアプリのアクセス制限・ブロックをGA化",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/control-claude-mobile-access",
-      "teaser": "社内導入時のガバナンス設定の選択肢が増えた。",
-      "thumb": "https://assets.claude.com/b43bc91126aef0fb8d00ee6cfce0f369cb0c1ef4.png?rect=0%2C72%2C3840%2C2016&amp;w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "ClaudeのProjects（並列スレッド実行）がTeam/Enterpriseでベータ提供開始",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
-      "teaser": "複数タスクを並列で任せる機能。自分のエージェント運用設計の参考になる。",
-      "thumb": "https://assets.claude.com/f25fb785329a24842bec1f32547c7ad9cb0f5f38.png?rect=0%2C72%2C3840%2C2016&amp;w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "Claudeのauto-connectがGA化、管理者設定後は初回利用時サインイン画面なしで接続",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
-      "teaser": "社内展開時のオンボーディング摩擦を減らす機能。",
-      "thumb": "https://assets.claude.com/d20ce10b93c04b6b199d727a338c558a200a8892.png?w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "ClaudeがApple Watch対応をGA化",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
-      "teaser": "プラットフォーム展開が広がっている一例。",
-      "thumb": "https://assets.claude.com/b28d7a728575a9a07792f44c01cb6eaa595cf875.png?rect=0%2C72%2C3840%2C2016&amp;w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "Claude DesignがスタンドアロンサイトからClaude内へ移行、旧サイトは12/14に終了",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
-      "teaser": "Claude Designを使っていれば12/14までに移行・ダウンロード対応が必要。",
-      "thumb": "https://assets.claude.com/9cfc58267afe74d7d9bf7e44fc39433085670985.png?rect=0%2C72%2C3840%2C2016&amp;w=2400&amp;h=1260&amp;fit=crop"
-    },
-    {
-      "time": "10:14",
-      "category": "AI企業ウォッチ",
-      "title": "Claude ScienceもClaude内へ統合、スタンドアロンアプリでのアクセスは終了（ベータ）",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/claude-science-moving-into-claude",
-      "teaser": "専用アプリを統合してClaude本体に一本化する流れ。",
-      "thumb": "https://assets.claude.com/fb3dea3469b9345b99520c88156f0715d03dcec6.png?rect=0%2C72%2C3840%2C2016&amp;w=2400&amp;h=1260&amp;fit=crop"
+      "time": "06:02",
+      "category": "知っておくこと",
+      "title": "PwC and AWS form Intelligent Cloud Group（AIエージェントの本番運用を担うマネージドサービス）",
+      "source": "marketscale.com",
+      "url": "https://marketscale.com/industries/software-and-technology/pwc-and-awss-new-group-will-keep-running-client-ai-agents-after-launch",
+      "teaser": "PwCが「客を握り続ける」運用ビジネスを公式に掲げた。「客が握れるか」という自分の思想と正面から逆の動きで、Big4面接でこの対立をどう語るかの材料になる",
+      "thumb": "https://res.cloudinary.com/marketscalecms/image/upload/f_auto,q_auto/v1/payload/media/pwc-and-awss-new-group-will-keep-running-client-ai-agents-after-launch?_a=BAMAABkU0"
     }
   ]
 }
