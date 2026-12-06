@@ -1,92 +1,57 @@
 {
   "edition": "総合",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06 06:04",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 07:40",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "12/5 22:43",
+      "time": "06:46",
       "category": "総合",
-      "title": "ドクさん 胎児性水俣病患者と対談",
+      "title": "「なりすまし」で血縁ない子が出生 父がクリニックを提訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44OS1lNlZCQ3pQazlfTi1QRkVteXktNXZMVVh4VDNzN2Z1a3JReHo4SG1tNGRTazdhVmVSN28xbkJBTW5OY0RKdVZSTEp3V0hj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PbWU2MnhBX1pVYU40clluekZaRGNGbGN0Wmt0YjBnREstNlJfeW5SS0tFd0JudEhoQ25Jbkh0cDZDXzY1NTAwdjltUktyR2hj?oc=5"
     },
     {
-      "time": "12/5 21:40",
+      "time": "06:15",
       "category": "総合",
-      "title": "裏金議員 パーティー再開が相次ぐ",
+      "title": "ネタニヤフ首相退陣の公算 イスラエル、新政権樹立合意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZbVhNeS1IOTBFUzZLTkFQaHhHOHM3VV8yelVQanpSakdDaEVEaGNqOTMxMVBjY2g3bWJRSGEtYjFvOHB0SzdaRUN0RUdXbHlR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVm83T0FSZnpWckpfUWtpcUprclF6V3pXVVFmNTBXVGtiTGZ2Q2JpNkNyVEItLVdMM09ybnU1WVVnb3Qzc1RONWVfR2dtc3JL?oc=5"
     },
     {
-      "time": "12/5 20:36",
-      "category": "国際",
-      "title": "米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5"
-    },
-    {
-      "time": "12/5 20:18",
-      "category": "総合",
-      "title": "総裁選で「化粧が下手」と指摘、首相が資金管理団体からメイク費用など５７６万円支出と説明",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1UmRUaUcxLUt4X2dNTXRYR1NraTBDQnJ0cURvcGdjdTBVVHZ3bXJ6aUt5NEZXSnpQU1VRMmdCdUtTdHRSZkE5VXhSeXBSdEUzZHBOYVd1anQwOGhhSG4wY2NnREpPdw?oc=5"
-    },
-    {
-      "time": "12/5 20:00",
-      "category": "総合",
-      "title": "【警報級大雨おそれ】まるで梅雨 平年の3倍超も 12月に異例の大雨【3時間ごと雨シミュレーション10日（木）まで／発雷確率】気象庁「解説情報」福岡・佐賀・長崎・大分・熊本・宮崎・鹿児島",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KRnMwSVV4cER6RTVBUERKb05hc2lNUkNqX2tSN2VFLVFldEhWVXhEU3FJMDRjNm9jT2FMU3NaaUJVVHlfakRFWmpaYmhuVjREQXVVLWthUQ?oc=5"
-    },
-    {
-      "time": "12/5 18:58",
-      "category": "経済",
-      "title": "都の「赤ちゃんギフト」事業、電子ギフト券８７３４万円分不正取得され大半が使用済みに",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bXNETXE4ajczSlhiYzNKLUd4eW9MWmVQdE55OXdUMzJkRmdETUxLdTJUTjRoSy1sQWNnTm5tTFR0dms1VjdZd3p5OTA4alBBWERfREhQd29BVGdpQmJJQW9BRV9xZw?oc=5"
-    },
-    {
-      "time": "12/5 18:44",
-      "category": "経済",
-      "title": "「ベーブ・ルースを失いたくない」とトランプ氏、エヌビディアのフアンＣＥＯを改めて擁護",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DNE85VUkzRWtJWVZRQy0zREhCSjVXREZpZVAwbk9YTm1NZUFDbExZalFyMzh6TGNiVnk0YlVlVHJyeHltd3hoYldUQVlZajJoZENwdW52U3NTNkRZOXpYVEN3?oc=5"
-    },
-    {
-      "time": "12/5 18:06",
+      "time": "05:00",
       "category": "社会",
-      "title": "6日～8日は九州から北陸で警報級の大雨か 12月に梅雨時のような暖湿流が列島へ(気象予報士 吉田 友海)",
-      "source": "tenki.jp",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MOGEtWnZiYW5Tb1RQclZ6akRsSHBJYm52LTR0WXYwUTVyemZqbURKalBpT0VRMEFDUWpEaFBpX2NrcnlpV1hCaVpuYno3cFN3cVB1bk5zYlNkeUhwN2xabi1QbnhuN3dRa3o0?oc=5"
+      "title": "福岡県議会 ハワイ視察 前議長側都合でホテル変更 キャンセル料 公費負担",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUJMb1VwZkQyQWdad3ZXempoM3N6WlZkdzUzUnhGaloyQXhBN1pqN1pHaHNVclFtTWg3NXktaF9ZVTUyRlJFOWNodThHVW5SeUdXS203Mjg0Y3lfZzZsQS1WVGhjZw?oc=5"
     },
     {
-      "time": "12/5 17:23",
-      "category": "テック",
-      "title": "歌声のAI模倣検出 YouTube新技術",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iX1JsQlB5b2Y4VWluUzJLQUVLazFZT19hZEtoeFFYeVAzWHpQNk9fOFVkQ29FNHczbWQ4VkxtbVdRM3FMSU8wOUdFYUJZX2xW?oc=5"
+      "time": "12/6 20:58",
+      "category": "社会",
+      "title": "前橋のクマ、排水路出口塞いだベニヤ板破って逃げ出し２人襲撃…専門家「クマの力を侮っていたのでは」",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cFJGcmdMN2NRNk9LcnZvNEYtYmF6THdObXkwLWdUbkxMdUN4LVZnWEdRRWU4LVlIcUU1eE1BVWR2a3k0UUdPMUpOYzYyVFBsWlAxQmlnbXJ3QktVeERhSXE4MlAxQQ?oc=5"
     },
     {
-      "time": "12/5 15:10",
-      "category": "経済",
-      "title": "エヌビディア、財務報告の内部統制に重大な不備…四半期報告書を期限内に提出できず（読売新聞オンライン）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52RE82MUtvOTgyby1GX2JUT29XSXNOYzNiTXJBT2JsbWhTRnVhREttcUxQZ3lQMndyN2pfWGM5dEMycVE0VTktaENBYWo4WF9TLXZLTDFpQUtGc3F6c045dnFnX09INTJ0NUJSODg4MFFCVDBDWjFOVDJDUmQ4aVE?oc=5"
+      "time": "12/6 20:05",
+      "category": "総合",
+      "title": "米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQR1hmc0dpT2JPNGx1MzNnLWVKWEtwblU4WS1Ha1B6c0Q3b1RwSHR6SU5LcTZKUWpSQldqU0tKTGZhUGJrZEhiYTZpMzA3blBmZ3VpU0kwZTV1Q0pMdk1BeGln?oc=5"
     },
     {
-      "time": "12/5 14:15",
-      "category": "テック",
-      "title": "ビットコイン 約3年ぶり安値",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13dU9TVmxjVUtUUXhrQlJJV3B3eXNscGZVQUJpSk8wZldaNENieTBDLUxfTndhMGpTeVNjcjBHNWw5NGV5a3lVcFBESXM0VWtV?oc=5"
+      "time": "12/6 18:40",
+      "category": "総合",
+      "title": "母グマか、緊急銃猟で駆除 前橋市住宅街、２人襲われけが",
+      "source": "時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yU3JOV0lSdFJYVVBubk5hdDZ6bE1XLV9NLUtWZ2tBY0NDR3NUcHRLY2JPOEE1Z05sRUNfSUVEYkNKaFBOYkh4QTdVN0lVUkkzejVzckRuM19KUl8zWEdkSEo0WQ?oc=5"
     },
     {
-      "time": "12/5 06:11",
-      "category": "国際",
-      "title": "連邦最高裁 米軍による銃殺刑の執行認める判断（TBS NEWS DIG Powered by JNN）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MUlRrVk9pdjA4a1lpc2FFQ3NpLTBqaDRuaTJlZk0zZk5NVXB3YUhla3ItaHRXYVJ5YldOSzFSeEdZWDFuNjZBSlJHU2ExUlREWklZUVFhblFobkZpd1Qta1pDRDFpQ05CdEQ0c0c0SFJnRnU0ZGpCY1NrRWszZVU?oc=5"
+      "time": "12/5 19:48",
+      "category": "科学",
+      "title": "地球の内核の回転、減速と後退を確認 その意味とは 24年論文(2/2)",
+      "source": "CNN.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ieGUxMmdLaFF0NXYwNjdwTUtwdTdUZ3FBM3g0TUNSN0w5M012VHJDUzBTN3p0d3JQRWpWWEVJaW9PUDIxQ0xuOFF3aXpVbHlvVG1VZVpvaw?oc=5"
     }
   ]
 }
