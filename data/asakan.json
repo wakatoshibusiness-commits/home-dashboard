@@ -1,24 +1,5 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-07",
-  "items": [
-    {
-      "time": "07:39",
-      "category": "知っておくこと",
-      "title": "MFが販売管理SaaS「FLAM」運営のフリップロジックを買収",
-      "source": "corp.moneyforward.com",
-      "url": "https://corp.moneyforward.com/news/release/corp/20261201-mf-press-2/",
-      "teaser": "会計SaaSの外側（受発注・在庫）領域をM&Aで取り込みに来ている動きで、垂直統合が進むほど顧客のベンダー依存は強まる方向。",
-      "thumb": "https://images.microcms-assets.io/assets/cdc7a580da2448369bcc9e8c43e3c265/85a12a2a000b4440890c302847cde2b9/mf_fliplogic_main.png"
-    },
-    {
-      "time": "07:39",
-      "category": "AI企業ウォッチ",
-      "title": "Anthropicが「事前学習lossを開発ペースの指標にすること」の限界を分析",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "teaser": "事前学習lossだけではRLによる能力向上や監視回避の悪化を捉えられず操作もされやすいとして、総合能力評価等の併用測定を提案。",
-      "thumb": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
-    }
-  ]
+  "date": "2026-12-08",
+  "items": []
 }
