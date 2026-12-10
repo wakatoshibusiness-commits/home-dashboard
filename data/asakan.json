@@ -1,5 +1,33 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-08",
-  "items": []
+  "date": "2026-12-11",
+  "items": [
+    {
+      "time": "07:59",
+      "category": "AI企業ウォッチ",
+      "title": "Googleが Gemini API changelogで Nano Banana 3 をGA化、Managed Agents Dashboardを公開、Lyria RealTimeは12/15廃止予定と発表",
+      "source": "aistudio.google.com",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "teaser": "画像生成の有料GA化とエージェント管理ダッシュボードが使えるようになった一方、リアルタイム音楽生成は来週で終了する。",
+      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+    },
+    {
+      "time": "07:59",
+      "category": "AI企業ウォッチ",
+      "title": "Googleが Gemini Transcribe 1 / Transcribe Live 1をリリース、gemini-omni-1.1-flashは12/10からomni-1.2へ転送開始",
+      "source": "aistudio.google.com",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "teaser": "最大8時間・93言語対応の文字起こしモデルが出た。音声系の自動化に使えるかもしれない一方、1.1系は静かに1.2へ振り替え済み。",
+      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+    },
+    {
+      "time": "07:59",
+      "category": "AI企業ウォッチ",
+      "title": "OpenAIがAPI changelog(12/2〜12/6)で Go SDK 4.0・Java SDK 5.0・組織設定のAdmin API対応を公開",
+      "source": "developers.openai.com",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "teaser": "SDKのメジャーバージョンが同時に上がった。OpenAI APIを使う自作ツールがあれば破壊的変更の有無を確認する価値がある。",
+      "thumb": "https://developers.openai.com/og/api/docs/changelog.png"
+    }
+  ]
 }

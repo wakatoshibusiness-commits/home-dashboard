@@ -1,50 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 06:02",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 08:00",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "04:15",
-      "category": "経済",
-      "title": "エヌビディアＣＥＯは捜査対象外、政府が本人に伝達＝バンス副大統領（ロイター）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tenBRdWZmenF4WFBlUTlmM3lia1RqTU1iMFNheUlvd2xUYVpIZGQxLVFkTUE5cDM0a2ppdjJ0dGNTU01XUk9JX3ZJdng1MHlqbkxvZlFiaTRNamRjdDdRU1ZVaVRTTDNaLW5LMVBMZkZZRXNoUlMxTC1DcWFKV1E?oc=5"
+      "time": "07:29",
+      "category": "国際",
+      "title": "イスラエルのネタニヤフ首相退陣 野党が連立政権 中東の紛争に転機 [イスラエル・パレスチナ問題]",
+      "source": "朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0bXZLVUlxS1UwY2NhME1mQVdRYUNxdzZmRGtZMXhRVl9Na0xiU2t1QU5TeDNSakhyRXYxbm53SkxINjFwb2VuN090V1loS04wUmpSa0Q2a1V4c255SXNqeExhWUxiNDQ?oc=5"
     },
     {
-      "time": "02:23",
+      "time": "07:22",
       "category": "経済",
-      "title": "スペースXとテスラが経営統合の協議打ち切り 条件合意できず",
+      "title": "ＮＹ株大幅下落、１５８６ドル安 ＡＩインフラ整備の先行き懸念",
+      "source": "時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VWGdYLUxST3gwRjlIdzN3SW1mMnc2TXNVOEh2V1VnV3hScy1iMXdTektPV1YzWWRWRVp0enhMYUtjSmMzOFZiVkFGTEpOSExYSVFXRGRDckRBUVFZTVBrYnV5Yw?oc=5"
+    },
+    {
+      "time": "05:23",
+      "category": "社会",
+      "title": "発砲事件前、別の歯科受診 広島、容疑者「治療気に食わず」（共同通信）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnalJIVWNIUnRPS3lJSVdaaHBqVHNlcHFQczRDN290d2o0U3B5WEZISHlQWnA4d3ludnJ1d19tQko4ODRIVC0wdW9OUGNyUldhQktYNjRON2tHcExGdEFnS3B6WHJFUlVaOC1uUV91aC0wZ2tydklqZkVpaFI3TmM?oc=5"
+    },
+    {
+      "time": "05:00",
+      "category": "総合",
+      "title": "臨時国会の会期延長、きょう決定…２３日まで延長する方向で調整",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SV3paTldQVVJ0VEZHbTJCWXlBeDhNbExWZkpBWGtiTzVraXpqLUp0aWl3U2U3TU5UX19EY1Z5b2pyblF3WWdQcElsb0EzOWVwbWYwNll1cTdqLXJKNE9EV0VWXzBDZw?oc=5"
+    },
+    {
+      "time": "05:00",
+      "category": "社会",
+      "title": "防衛費、５年６０兆円台半ばで最終調整…高市首相がきょう財源確保を含めた対応指示",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95ZG9rTzBjWkc3UTRCeUR4U2E2aUJ3N0xSMXhzZTlvRlhCVzNYeDFhbUF6aGhyNnhFTDkyMjVDRlc0NHhMa0U0c21EUEJVWlZkYlVTXzBpYUVwYUZYMjNUSUZfQ18xUQ?oc=5"
+    },
+    {
+      "time": "03:53",
+      "category": "テック",
+      "title": "NYダウ急落1586ドル安 データセンター建設停止、キャタピラー8%安",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rMThYR3paZEFSV1NnWElmNktzUVg5MDYwOEIzeURGdFFCYkpnNzBiX2VzSFNGZXpKZi1URUhmRFl3Z09nOEpDRGNVVnNyTTdXaTRoWGRpcVVUd1pERjVIdzhXdVQ1bU1Qa2NQQg?oc=5"
+    },
+    {
+      "time": "02:57",
+      "category": "経済",
+      "title": "ＩＭＦ「米ＦＲＢの金融引き締めは適切」、物価安定重視を全面支持",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCNU1ZNm1jckdKMlYwUEV0RlVrVENsOWVGeDVaMzlYOUQxWF94S2o5ZG1CcDZrR3ZabXdhbEtXRFlkczVxZ0FGZDhudU0zVDZCTzBvRGg4SmV3TExUREZHM2puTHJScFRPNzF4ZjFEYVVqZHVoRWg1SUVLVEpHZw?oc=5"
+    },
+    {
+      "time": "01:56",
+      "category": "経済",
+      "title": "米当局、「バーゼル3」の米国版規則を最終決定 規制緩和に方向転換",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbDlOOXFQalAxb3JxZVZndGtYM0F5eEx1TmhPRXFGT0Z0T3dBS2RTMHNiQmdFQUhQTC1qNkpaUEZqMEMyTVJ5aWQ0QWpRdkt3RWdVRDdaTzNHdXV2eWswMkoxSmNmNzJrOWR2bw?oc=5"
+    },
+    {
+      "time": "12/10 23:37",
+      "category": "総合",
+      "title": "安保関連費5年総額80兆円超 調整",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVdS1qUUc5ME4zSGlRUV9qZzN6ZlZfa3B2Q1NGVWt5aHNaWEs5M2NMd1p0ZWhIQVZNZ2ZQa2Vsb2RSbnF0VDhwZDdCREtyYWxy?oc=5"
+    },
+    {
+      "time": "12/10 22:21",
+      "category": "国際",
+      "title": "プーチン氏、コカ・コーラ資産は一時管理せず 「トランプ氏から要請」",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbnViZExBSFZZVDdjUHA0UGlSQV9BOTJxSXNlSkNtaWJmNV9adzAxSFBvcFpiV1AwMHBtaG9xSHd6STVQUjUtNUR4MHBuNm9CdEw5c1B6amp1RnRKQklUUDhjVDRYemxscHpQOQ?oc=5"
+    },
+    {
+      "time": "12/10 21:13",
+      "category": "総合",
+      "title": "ノーベル賞授賞式 硤合憲三さんにメダル授与",
       "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXQThxYjk5aENZVW05SFF5N1ZTVXhjYldVR0hQQ01wZmcxREU0cm4yM0tpal82ekZJX1FmTkFiX19KRnNvMVRLNG0ySjJadTJOSlpfOFI0SVZPdjRlTjYw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94WklSQkc3LUpLNnpDVzBIUktXUzNwc2JudUF0M3d6bFZaOTlqTWY0N3lmRDhfbzQxeXNMSXZzTlBvSnB0QVlsemU3SE5uc3hCczZVempYaFFmMTFyMzQw?oc=5"
     },
     {
-      "time": "12/7 23:23",
-      "category": "経済",
-      "title": "【NY為替オープニング】米株23時間取引開始、AI関連株安、FOMCの来年の金利見通しを睨む",
-      "source": "ザイFX！",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5endkU1hSNWEwcHZqX0NPQzlaelgwMWpvQjlmcGNYVVRnQUN3VlRaZUJEb0FyYnRNMmNmaGd5SXNuRXRlVWZvOUlYMklkaUt5eWc?oc=5"
-    },
-    {
-      "time": "12/7 14:02",
+      "time": "12/10 19:00",
       "category": "テック",
-      "title": "新作「INFOBAR ZERO」人気 「ご予約数は当社の予想を上回る状況」とKDDI（ITmedia Mobile）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZHZmZnFzRnd0cWxiZG92ckQyekNCTTRibGRBVmlZLTRLMGxpUGY1cFdSMUVNTENyZGI0bC0wQ1hTanI2U0NHZWxVS2ZUajIzZzRMc2JzcjNEQzBPcTZxVjhVTF9jaDlXdzA4UUt3WXBjZHY4TEQzQnRqOFZTRzg?oc=5"
-    },
-    {
-      "time": "12/7 09:10",
-      "category": "テック",
-      "title": "ＡＩ「読書感想文」に戸惑う教師、違和感頼りに見極め…「使いこなす感想文」にかじ切る学校も（読売新聞オンライン）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xT3Y4dmhLamdlYmZpRGhZbnJlSWdlRGVUMzRrdGgwUVNSWEhCMGY3VkNNaDRtQTBveGhDSHQwNzk0U3pFUS1GZy00X1dneDdNTmJydWNrektzelQ5TXltM0lrbUZaZ3hlMWJSR3dyN01PZmNLUGZRWmFybkNwZGM?oc=5"
-    },
-    {
-      "time": "12/7 05:00",
-      "category": "科学",
-      "title": "自由研究で小4が見つけた流れ星、激レアだった 発見者として論文に（朝日新聞）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14bXFKbFdpSUJEb1J0YTVCd2h3Z2x3U3k0SzdKUHlmRXBNRFAtZDZBOVJQQUdER1AwN3VyZWVuOV9BY3VxYnhWbUtyZl9KLXJtTm5yR2xyZ28tcnVENWkxcERweWVsUnFpNXl4SHhQb1Y5NWFsakpxUWd5TVdub0U?oc=5"
+      "title": "【速報】マイクロソフト製品に深刻な脆弱性",
+      "source": "47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BV2R6VFVJdk0xeWNUeWV4bTNMa0dpNGZpWjQxVW9JeWV3NlRlWEFmVXJvZFYyMWxNUXpWLWV5c09HNUlCOFEwd2xFMA?oc=5"
     }
   ]
 }
