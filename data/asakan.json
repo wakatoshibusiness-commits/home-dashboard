@@ -1,33 +1,42 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
-      "time": "07:59",
+      "time": "18:33",
       "category": "AI企業ウォッチ",
-      "title": "Googleが Gemini API changelogで Nano Banana 3 をGA化、Managed Agents Dashboardを公開、Lyria RealTimeは12/15廃止予定と発表",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "teaser": "画像生成の有料GA化とエージェント管理ダッシュボードが使えるようになった一方、リアルタイム音楽生成は来週で終了する。",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+      "title": "Anthropicがリスク評価を更新、誤整合リスクを引き上げ・次期モデル着手を延期",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "teaser": "誤整合は上方修正、自動化AI R&Dは「不確実」へ格下げという逆方向の変化が同時に出ている点が気になる。",
+      "thumb": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
     },
     {
-      "time": "07:59",
+      "time": "18:33",
       "category": "AI企業ウォッチ",
-      "title": "Googleが Gemini Transcribe 1 / Transcribe Live 1をリリース、gemini-omni-1.1-flashは12/10からomni-1.2へ転送開始",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "teaser": "最大8時間・93言語対応の文字起こしモデルが出た。音声系の自動化に使えるかもしれない一方、1.1系は静かに1.2へ振り替え済み。",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+      "title": "OpenAIが「GPT-6.3 Astra」を発表",
+      "source": "openai.com",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "teaser": "API価格はGPT-6.2 Astraと同額のまま、Codex/Responses APIに「持続実行モード」を追加——価格より機能強化で差をつける構え。",
+      "thumb": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
     },
     {
-      "time": "07:59",
+      "time": "18:33",
       "category": "AI企業ウォッチ",
-      "title": "OpenAIがAPI changelog(12/2〜12/6)で Go SDK 4.0・Java SDK 5.0・組織設定のAdmin API対応を公開",
-      "source": "developers.openai.com",
-      "url": "https://developers.openai.com/api/docs/changelog",
-      "teaser": "SDKのメジャーバージョンが同時に上がった。OpenAI APIを使う自作ツールがあれば破壊的変更の有無を確認する価値がある。",
-      "thumb": "https://developers.openai.com/og/api/docs/changelog.png"
+      "title": "Claude PlatformがMessages APIに「async tools」を追加",
+      "source": "platform.claude.com",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "teaser": "遅いツール呼び出しでも処理を止めずwaitツールで結果待ちができるようになり、自作の自動化ツールの設計に直結しうる変更。",
+      "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
+    },
+    {
+      "time": "18:33",
+      "category": "AI企業ウォッチ",
+      "title": "Google、Gemini 4のプロンプトキャッシュ課金を2027年1月に変更予告",
+      "source": "aistudio.google.com",
+      "url": "https://aistudio.google.com/docs/changelog#12-11-2026",
+      "teaser": "キャッシュ書き込みは単価1.25倍・読み取りは0.05倍に——キャッシュ戦略を組んでいるなら今のうちに料金表を見直す価値がある。",
+      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
     }
   ]
 }

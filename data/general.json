@@ -1,92 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11 08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 18:35",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "07:29",
-      "category": "国際",
-      "title": "イスラエルのネタニヤフ首相退陣 野党が連立政権 中東の紛争に転機 [イスラエル・パレスチナ問題]",
-      "source": "朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0bXZLVUlxS1UwY2NhME1mQVdRYUNxdzZmRGtZMXhRVl9Na0xiU2t1QU5TeDNSakhyRXYxbm53SkxINjFwb2VuN090V1loS04wUmpSa0Q2a1V4c255SXNqeExhWUxiNDQ?oc=5"
-    },
-    {
-      "time": "07:22",
+      "time": "17:15",
       "category": "経済",
-      "title": "ＮＹ株大幅下落、１５８６ドル安 ＡＩインフラ整備の先行き懸念",
-      "source": "時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VWGdYLUxST3gwRjlIdzN3SW1mMnc2TXNVOEh2V1VnV3hScy1iMXdTektPV1YzWWRWRVp0enhMYUtjSmMzOFZiVkFGTEpOSExYSVFXRGRDckRBUVFZTVBrYnV5Yw?oc=5"
+      "title": "永守重信氏らに4400億円請求 香港ファンドがニデック旧経営陣を提訴",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hY3JmdUFHT2t1Zm5sT1QyWVduY3BmSWRHdnRPVXpydk9iWFVQaWhyRnpQQ2NydWFULWZlbzI3TlowSFAtakdQelNQb29Jc2JwZEYtVjNuM2VLai1hSHY2OExHYkhNMXhIZjV5MA?oc=5"
     },
     {
-      "time": "05:23",
-      "category": "社会",
-      "title": "発砲事件前、別の歯科受診 広島、容疑者「治療気に食わず」（共同通信）",
+      "time": "16:50",
+      "category": "経済",
+      "title": "ディズニー顧客情報流出か 外部委託先に不正アクセス（共同通信）",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnalJIVWNIUnRPS3lJSVdaaHBqVHNlcHFQczRDN290d2o0U3B5WEZISHlQWnA4d3ludnJ1d19tQko4ODRIVC0wdW9OUGNyUldhQktYNjRON2tHcExGdEFnS3B6WHJFUlVaOC1uUV91aC0wZ2tydklqZkVpaFI3TmM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zODNfVFNnUXpYOFo0bGl1QlVNZ0duNUhNZGE0eVBqOEpwWlJTMG5oSHc2N0g2bHpGZHR3X3NSY08wLU96bTF4UVgzRGVPVWktQmlFbk5RUDNSQm9IdUlldERiRlhHalk2U2xsVUZOVV9VNUJkXzJRcnBmbmlEckk?oc=5"
+    },
+    {
+      "time": "15:38",
+      "category": "経済",
+      "title": "ソフトバンクグループ、新興DCを即売却 エヌビディア・フアン氏の不倫相手との関係懸念",
+      "source": "産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNFhDb3B4OEREV2JsU2VfY0VkUGtuYUFYcEYydmRHU0NJZkNJa0FQa0xESVVuOFA3UDRoa2l3MW5rRDhNbGV2alNpQVpDcXBadDBKbDJYUFppaEFST0JSTXhjQ1RITmh5bXhTbnVHQ0R0TWVWQVE?oc=5"
+    },
+    {
+      "time": "15:31",
+      "category": "国際",
+      "title": "駐米イスラエル大使が辞任表明、ネタニヤフ氏退陣受け 入植地拡大推進派（ＡＦＰ＝時事）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNXdvZWdScXo3eWEtY29LOFotbkVvQTFNbmZycTZ1UHktWDVEa0t5dzBobFI5NEhLRGxROUpiZU4zWmVwdUZIZHlFZzdlN1NXWEJ3VGd6aWNHNmlEbGNEdFlYQWczSVFQMWl3VFVNSmllMmdweHE1LWkzelpyRlE?oc=5"
+    },
+    {
+      "time": "14:52",
+      "category": "テック",
+      "title": "着衣なくスマホも見つからず 新たに判明の19歳女子大学生 行方不明後まもなく死亡か 宮城山中2遺体事件",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94Y0VtZE1aNDd2M2RCbTZoLUZLdjNBNXBNWXFuSnY4T0VQVkxGcU5PRk9SbXdZMVMwdDZLUk54TDVEMW1BYzZodVNrSWJDSDRQ?oc=5"
+    },
+    {
+      "time": "13:20",
+      "category": "国際",
+      "title": "ロシアとウクライナ、年末年始とロシア正教会のクリスマスに一時停戦へ…米露首脳電話会談で一致",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wWE9aODFCbU5MQmlZSm1wekdsLWpoZmVWa0pfc0k5YnVEOW1VN2xPZmtpTWR6THpDdy15MFdic3dhX1JESldzMHBnNzJsM0ZNRFdPcjFZbzRnSGE1a3dLNzJR?oc=5"
+    },
+    {
+      "time": "12:24",
+      "category": "社会",
+      "title": "行方不明直後に死亡か 身元判明の静岡・掛川市の女子大学生 宮城の山中から2遺体 女子高校生の遺体を遺棄した疑いなどで男(34)を逮捕（TBS NEWS DIG Powered by JNN）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTLUhEMHVzVWh4ckI0RVAzMzhyU1k1M196bjBuYlBPc1A4bjZpd29UTzl3WGx0ckdvTF9YVXdHZXRsN0s3QWdIUVp4QTg1SnZQZnRTTzdKRnU4UGZrUzZTdWt0aGhLNlhCbXpjUDlsT0RNaDc4R3gtT0w1RGpxems?oc=5"
+    },
+    {
+      "time": "12:08",
+      "category": "総合",
+      "title": "米国防当局者、高市首相「安保経費GDP比3％」に不満か 「米国は国防費3.5％要求」",
+      "source": "産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnFiZHh0OHNENUw2MGxtWmp5cDBZTWkzVktCREhOZldiaDRyRng0TUFKQ2x3Rkx2YnpmQ0EyS3hYZjBIMG9ZSmpJX0tpRFlCeU8xWFV0d1FGQTdPczZqRk9tV1l5UTNxMmpzSGpqUDFYc0M1dmhuOFBZZEViYnh6dld3M2ZUQkQ0WjBId1FxMS1BVDFfM2d6SE44ckppOFF4dHF6bUxuTXhtWlpPRVNWNg?oc=5"
+    },
+    {
+      "time": "12:00",
+      "category": "総合",
+      "title": "訓練中の小型機墜落、行方不明３人の捜索続く…航空事故調査官派遣・現地で聞き取りへ",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51ZVhsRVVsOGR6d3p3ZEREYUdMelVrMDRlWm8wXzlObFhwRWt6NV9pdm5pcE5vRU5mSTJOSkRoRkMzWlVWLU5WTVlaR2xPR05xWGgzRnJrbEV6bERQZ25BMVlBWWx2d2NET2Q1ckFmUXFFUQ?oc=5"
+    },
+    {
+      "time": "11:55",
+      "category": "社会",
+      "title": "拷問想定した“訓練”か 「いじめのようだった」20代の陸自隊員が死亡 長野・松本市の山中で「私的な訓練」参加",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjSjM3bHktUTNYNzFMcEZ0dkU4WTNSNm45MkNjUzE5TEJmQzBZblRyVG9sTXBaNEwySXNwRDI3cVNJbnd1TjFmQ3V6NzJEYVVuTU9LQlllRmVEWmY2VTBVZGQxQ1l0VlNkZXdwN1Z0R19XYldVYTgwWm1EVWhlckU?oc=5"
+    },
+    {
+      "time": "11:03",
+      "category": "科学",
+      "title": "【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…（メディカルドック）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qa1pzYTNaUkhKVDdrYWdnSS01NThzMHRWb0F4SXNGb0dseXQ5MnZtajV2enB2cml5ZjRnS0pCRXBfU3huUXBseVdsUWVsNEhuNmY4bHhaTkFlbHRBdFJ0eVNUdndNb0FQVVVUT0dTcnBlZFJZRWhPOXJJMzRfelE?oc=5"
     },
     {
       "time": "05:00",
       "category": "総合",
-      "title": "臨時国会の会期延長、きょう決定…２３日まで延長する方向で調整",
+      "title": "強硬派でも現実的、イスラエル新首相・アイゼンコット氏…ガザは「外交的解決を優先」",
       "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SV3paTldQVVJ0VEZHbTJCWXlBeDhNbExWZkpBWGtiTzVraXpqLUp0aWl3U2U3TU5UX19EY1Z5b2pyblF3WWdQcElsb0EzOWVwbWYwNll1cTdqLXJKNE9EV0VWXzBDZw?oc=5"
-    },
-    {
-      "time": "05:00",
-      "category": "社会",
-      "title": "防衛費、５年６０兆円台半ばで最終調整…高市首相がきょう財源確保を含めた対応指示",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95ZG9rTzBjWkc3UTRCeUR4U2E2aUJ3N0xSMXhzZTlvRlhCVzNYeDFhbUF6aGhyNnhFTDkyMjVDRlc0NHhMa0U0c21EUEJVWlZkYlVTXzBpYUVwYUZYMjNUSUZfQ18xUQ?oc=5"
-    },
-    {
-      "time": "03:53",
-      "category": "テック",
-      "title": "NYダウ急落1586ドル安 データセンター建設停止、キャタピラー8%安",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rMThYR3paZEFSV1NnWElmNktzUVg5MDYwOEIzeURGdFFCYkpnNzBiX2VzSFNGZXpKZi1URUhmRFl3Z09nOEpDRGNVVnNyTTdXaTRoWGRpcVVUd1pERjVIdzhXdVQ1bU1Qa2NQQg?oc=5"
-    },
-    {
-      "time": "02:57",
-      "category": "経済",
-      "title": "ＩＭＦ「米ＦＲＢの金融引き締めは適切」、物価安定重視を全面支持",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCNU1ZNm1jckdKMlYwUEV0RlVrVENsOWVGeDVaMzlYOUQxWF94S2o5ZG1CcDZrR3ZabXdhbEtXRFlkczVxZ0FGZDhudU0zVDZCTzBvRGg4SmV3TExUREZHM2puTHJScFRPNzF4ZjFEYVVqZHVoRWg1SUVLVEpHZw?oc=5"
-    },
-    {
-      "time": "01:56",
-      "category": "経済",
-      "title": "米当局、「バーゼル3」の米国版規則を最終決定 規制緩和に方向転換",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbDlOOXFQalAxb3JxZVZndGtYM0F5eEx1TmhPRXFGT0Z0T3dBS2RTMHNiQmdFQUhQTC1qNkpaUEZqMEMyTVJ5aWQ0QWpRdkt3RWdVRDdaTzNHdXV2eWswMkoxSmNmNzJrOWR2bw?oc=5"
-    },
-    {
-      "time": "12/10 23:37",
-      "category": "総合",
-      "title": "安保関連費5年総額80兆円超 調整",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVdS1qUUc5ME4zSGlRUV9qZzN6ZlZfa3B2Q1NGVWt5aHNaWEs5M2NMd1p0ZWhIQVZNZ2ZQa2Vsb2RSbnF0VDhwZDdCREtyYWxy?oc=5"
-    },
-    {
-      "time": "12/10 22:21",
-      "category": "国際",
-      "title": "プーチン氏、コカ・コーラ資産は一時管理せず 「トランプ氏から要請」",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbnViZExBSFZZVDdjUHA0UGlSQV9BOTJxSXNlSkNtaWJmNV9adzAxSFBvcFpiV1AwMHBtaG9xSHd6STVQUjUtNUR4MHBuNm9CdEw5c1B6amp1RnRKQklUUDhjVDRYemxscHpQOQ?oc=5"
-    },
-    {
-      "time": "12/10 21:13",
-      "category": "総合",
-      "title": "ノーベル賞授賞式 硤合憲三さんにメダル授与",
-      "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94WklSQkc3LUpLNnpDVzBIUktXUzNwc2JudUF0M3d6bFZaOTlqTWY0N3lmRDhfbzQxeXNMSXZzTlBvSnB0QVlsemU3SE5uc3hCczZVempYaFFmMTFyMzQw?oc=5"
-    },
-    {
-      "time": "12/10 19:00",
-      "category": "テック",
-      "title": "【速報】マイクロソフト製品に深刻な脆弱性",
-      "source": "47NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BV2R6VFVJdk0xeWNUeWV4bTNMa0dpNGZpWjQxVW9JeWV3NlRlWEFmVXJvZFYyMWxNUXpWLWV5c09HNUlCOFEwd2xFMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TTlJ2eHQ0Z0tuRHRDajVNLWI2cXhvOFdjZE1oNzk4VldFMk5XaV9IVGtsUmJQUUdWb0MyQmpjU0RzN0c2MmF6NlJ4Tm0zNXBONjFzWWF0WnZvYUt1azVseXNR?oc=5"
     }
   ]
 }
