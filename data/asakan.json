@@ -1,42 +1,33 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "time": "18:33",
-      "category": "AI企業ウォッチ",
-      "title": "Anthropicがリスク評価を更新、誤整合リスクを引き上げ・次期モデル着手を延期",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "teaser": "誤整合は上方修正、自動化AI R&Dは「不確実」へ格下げという逆方向の変化が同時に出ている点が気になる。",
-      "thumb": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
+      "time": "13:16",
+      "category": "知っておくこと",
+      "title": "弥生「スマート証憑管理」がPFU「ScanSnap Cloud」と連携開始",
+      "source": "yayoi-kk.co.jp",
+      "url": "https://www.yayoi-kk.co.jp/company/pressrelease/detail.20261210/",
+      "teaser": "移行元の弥生が証憑管理を強化——MF側との機能差を比較しておく材料になる",
+      "thumb": "https://www.yayoi-kk.co.jp/content/dam/yayoi-corp/img/gtop_og.png"
     },
     {
-      "time": "18:33",
-      "category": "AI企業ウォッチ",
-      "title": "OpenAIが「GPT-6.3 Astra」を発表",
-      "source": "openai.com",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "teaser": "API価格はGPT-6.2 Astraと同額のまま、Codex/Responses APIに「持続実行モード」を追加——価格より機能強化で差をつける構え。",
-      "thumb": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+      "time": "13:16",
+      "category": "知っておくこと",
+      "title": "freeeカード決済データ分析：AIサービスへの支払いが約6.3倍",
+      "source": "corp.freee.co.jp",
+      "url": "https://corp.freee.co.jp/news/20261210_freeecard_survey.html",
+      "teaser": "法人カード実データでAI投資が1年で6.3倍——Big4面接で聞かれる企業のAI活用動向に使える具体的な数字",
+      "thumb": "https://corp.freee.co.jp/img/ogp-freee.png"
     },
     {
-      "time": "18:33",
+      "time": "13:16",
       "category": "AI企業ウォッチ",
-      "title": "Claude PlatformがMessages APIに「async tools」を追加",
+      "title": "Claude PlatformがManaged AgentsのCustom Toolsに権限ポリシーを追加",
       "source": "platform.claude.com",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "teaser": "遅いツール呼び出しでも処理を止めずwaitツールで結果待ちができるようになり、自作の自動化ツールの設計に直結しうる変更。",
+      "teaser": "Managed Agentsのcustom toolsに権限ポリシー(auto/always_ask)が追加——自作エージェントの権限設計を見直す材料になる",
       "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
-    },
-    {
-      "time": "18:33",
-      "category": "AI企業ウォッチ",
-      "title": "Google、Gemini 4のプロンプトキャッシュ課金を2027年1月に変更予告",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog#12-11-2026",
-      "teaser": "キャッシュ書き込みは単価1.25倍・読み取りは0.05倍に——キャッシュ戦略を組んでいるなら今のうちに料金表を見直す価値がある。",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
     }
   ]
 }

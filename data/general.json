@@ -1,92 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12 18:35",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 13:18",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "17:15",
+      "time": "12:05",
+      "category": "社会",
+      "title": "遺体に11か所の刺し傷など 女性(28)がアパートで血を流して死亡していた事件 近くには血の付いた包丁3本 自殺した男性が事件に関与した可能性 東京・足立区（TBS NEWS DIG Powered by JNN）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMXpxWnR5RFo5dkRyWXcxQ0VMMXpRTUNxX0U1eHhfTERfSFduYS05OWl0aWQtX2x4WFNqalVGUGVxLUJsd2hPeFBsbFJpUklfbFNzX29aY1ZaeFNtWnFFT3BLVVFrcU01bjdrNktXRmU4WDhhX1ZGTWRObzNIa00?oc=5"
+    },
+    {
+      "time": "11:29",
+      "category": "経済",
+      "title": "全日空 会員サービスを一時停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ubEtzWERLTWQ1LVo1emZyeVQwSlYwZEttd3VTVU9fTU9FSGt0NExNaWR6ZWpZbGRMR0R3VHJ6V0tuZEdieWRzR0M5cVlWUDhO?oc=5"
+    },
+    {
+      "time": "11:27",
+      "category": "総合",
+      "title": "イスラエル 新政権へ大規模デモ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HcmRSUEpVc2xZM3gxZ1o2R0xWR01nOEhrc1FyV0Foc3QwSTdCbmR5N0FQYjlhQ2UxYjlqREp3LTA1STh3TURXTEx6OTNqU29D?oc=5"
+    },
+    {
+      "time": "11:09",
+      "category": "国際",
+      "title": "バンス氏、「グローバリズムは終焉した」 米労働者への還元要求（ロイター）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50OXFHWXNPS2dlbndTN1dkRUk4enVnZmJnYzRFQ1BNWEF6cFJyRnZMYmwxazFwS2tfZzEzRWNOX3Mtdkg1N1hPZzZ4dFRpYkR1NWVQMWUwZ0pTNlpEMVRpQ2ZuTDhFZ3I3MjRobFY0dDZpbGgxUzNabHNwN3BMTk0?oc=5"
+    },
+    {
+      "time": "10:35",
+      "category": "総合",
+      "title": "トランプ氏 ウ大統領に訪露要求か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSGNkblVlREhiNnhnU1FaOUczd1RROUdPcXBVeHNQcWl6aUtyWDltQWN3SUpRTU9kYTV2UFNJQjVIZ3VRd3hPelNGYThXQ2tE?oc=5"
+    },
+    {
+      "time": "08:39",
+      "category": "テック",
+      "title": "再処理工場 完成約2年延期で調整",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yS1EzUmdHelp2UmhZUEFGVzZ1UmJRM3g3dW1JZlZtamdHNF84YmNTN2RDUGQxY0hDWXVhQjdaSDVoWnJoQ2VJSW5CUkVQMFcy?oc=5"
+    },
+    {
+      "time": "07:03",
+      "category": "社会",
+      "title": "問われる私的訓練「黙認」姿勢 実態把握遅く・陸自隊員死亡事件―防衛省：時事ドットコム",
+      "source": "時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3X1l4ckxZWXdRV0Q0VHpYUkNqdU53dnE1UHRfM0FfM2JCaWVRRW43UlZ6aFAtbTIzNzVHQ1BJVU9lYXA1RGZDWF91aXh3MERyNWFZUk1Ib0Nkd2xlaUl1cjFZUQ?oc=5"
+    },
+    {
+      "time": "05:00",
+      "category": "経済",
+      "title": "三菱UFJ、さらば大銀行の栄光 3つの破壊で挑む預金「再発明」",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NaDljMWVmeGFNUXU5X29fbE1NVEU3Y050dlJvZW9GT0NScUNweVhWTWprQ2puTWxWckhlR0oyT2Jrd3V4cHRpcUhLWXNOY1NhWHAtRlNaOHJ5OTlfR2lSRUVoUGlXUk1QRTVzQQ?oc=5"
+    },
+    {
+      "time": "03:04",
+      "category": "総合",
+      "title": "【動画】集合住宅から20代とみられる女性の遺体 外傷あり",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lU0NYRHFzcm9ZSDRPdmh0WHdMZFpnSFRHcWtObVRocGRrVzgxbkdzZGVpMGxiMlpkaC1CY281dkM5bjk1RmZfdGFZVHMxZFlXbGJ6bktmSnhNaUpZZ1E?oc=5"
+    },
+    {
+      "time": "01:30",
+      "category": "総合",
+      "title": "セルビア首都ベオグラード近郊の爆薬製造工場で大規模爆発 少なくとも11人死亡、1600人超ケガ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qdTRLS0pOelBkUDV0UklTcnlvM0x4cXc3TzdKaTFnUkhjVEhDQW9DODlTZUtwSkIxa1JpYjRPWVVnZHFuNldpMlpSanJfY09OTmxlQkN2OU94WVFsVDlNX21WeUVLZkc5U20zVmlmRmROcmtZaTNTc3BrQm13cms?oc=5"
+    },
+    {
+      "time": "12/12 17:15",
       "category": "経済",
       "title": "永守重信氏らに4400億円請求 香港ファンドがニデック旧経営陣を提訴",
       "source": "日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hY3JmdUFHT2t1Zm5sT1QyWVduY3BmSWRHdnRPVXpydk9iWFVQaWhyRnpQQ2NydWFULWZlbzI3TlowSFAtakdQelNQb29Jc2JwZEYtVjNuM2VLai1hSHY2OExHYkhNMXhIZjV5MA?oc=5"
     },
     {
-      "time": "16:50",
-      "category": "経済",
-      "title": "ディズニー顧客情報流出か 外部委託先に不正アクセス（共同通信）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zODNfVFNnUXpYOFo0bGl1QlVNZ0duNUhNZGE0eVBqOEpwWlJTMG5oSHc2N0g2bHpGZHR3X3NSY08wLU96bTF4UVgzRGVPVWktQmlFbk5RUDNSQm9IdUlldERiRlhHalk2U2xsVUZOVV9VNUJkXzJRcnBmbmlEckk?oc=5"
-    },
-    {
-      "time": "15:38",
-      "category": "経済",
-      "title": "ソフトバンクグループ、新興DCを即売却 エヌビディア・フアン氏の不倫相手との関係懸念",
-      "source": "産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNFhDb3B4OEREV2JsU2VfY0VkUGtuYUFYcEYydmRHU0NJZkNJa0FQa0xESVVuOFA3UDRoa2l3MW5rRDhNbGV2alNpQVpDcXBadDBKbDJYUFppaEFST0JSTXhjQ1RITmh5bXhTbnVHQ0R0TWVWQVE?oc=5"
-    },
-    {
-      "time": "15:31",
-      "category": "国際",
-      "title": "駐米イスラエル大使が辞任表明、ネタニヤフ氏退陣受け 入植地拡大推進派（ＡＦＰ＝時事）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yNXdvZWdScXo3eWEtY29LOFotbkVvQTFNbmZycTZ1UHktWDVEa0t5dzBobFI5NEhLRGxROUpiZU4zWmVwdUZIZHlFZzdlN1NXWEJ3VGd6aWNHNmlEbGNEdFlYQWczSVFQMWl3VFVNSmllMmdweHE1LWkzelpyRlE?oc=5"
-    },
-    {
-      "time": "14:52",
+      "time": "12/12 13:26",
       "category": "テック",
-      "title": "着衣なくスマホも見つからず 新たに判明の19歳女子大学生 行方不明後まもなく死亡か 宮城山中2遺体事件",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94Y0VtZE1aNDd2M2RCbTZoLUZLdjNBNXBNWXFuSnY4T0VQVkxGcU5PRk9SbXdZMVMwdDZLUk54TDVEMW1BYzZodVNrSWJDSDRQ?oc=5"
-    },
-    {
-      "time": "13:20",
-      "category": "国際",
-      "title": "ロシアとウクライナ、年末年始とロシア正教会のクリスマスに一時停戦へ…米露首脳電話会談で一致",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wWE9aODFCbU5MQmlZSm1wekdsLWpoZmVWa0pfc0k5YnVEOW1VN2xPZmtpTWR6THpDdy15MFdic3dhX1JESldzMHBnNzJsM0ZNRFdPcjFZbzRnSGE1a3dLNzJR?oc=5"
-    },
-    {
-      "time": "12:24",
-      "category": "社会",
-      "title": "行方不明直後に死亡か 身元判明の静岡・掛川市の女子大学生 宮城の山中から2遺体 女子高校生の遺体を遺棄した疑いなどで男(34)を逮捕（TBS NEWS DIG Powered by JNN）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTLUhEMHVzVWh4ckI0RVAzMzhyU1k1M196bjBuYlBPc1A4bjZpd29UTzl3WGx0ckdvTF9YVXdHZXRsN0s3QWdIUVp4QTg1SnZQZnRTTzdKRnU4UGZrUzZTdWt0aGhLNlhCbXpjUDlsT0RNaDc4R3gtT0w1RGpxems?oc=5"
-    },
-    {
-      "time": "12:08",
-      "category": "総合",
-      "title": "米国防当局者、高市首相「安保経費GDP比3％」に不満か 「米国は国防費3.5％要求」",
-      "source": "産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnFiZHh0OHNENUw2MGxtWmp5cDBZTWkzVktCREhOZldiaDRyRng0TUFKQ2x3Rkx2YnpmQ0EyS3hYZjBIMG9ZSmpJX0tpRFlCeU8xWFV0d1FGQTdPczZqRk9tV1l5UTNxMmpzSGpqUDFYc0M1dmhuOFBZZEViYnh6dld3M2ZUQkQ0WjBId1FxMS1BVDFfM2d6SE44ckppOFF4dHF6bUxuTXhtWlpPRVNWNg?oc=5"
-    },
-    {
-      "time": "12:00",
-      "category": "総合",
-      "title": "訓練中の小型機墜落、行方不明３人の捜索続く…航空事故調査官派遣・現地で聞き取りへ",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51ZVhsRVVsOGR6d3p3ZEREYUdMelVrMDRlWm8wXzlObFhwRWt6NV9pdm5pcE5vRU5mSTJOSkRoRkMzWlVWLU5WTVlaR2xPR05xWGgzRnJrbEV6bERQZ25BMVlBWWx2d2NET2Q1ckFmUXFFUQ?oc=5"
-    },
-    {
-      "time": "11:55",
-      "category": "社会",
-      "title": "拷問想定した“訓練”か 「いじめのようだった」20代の陸自隊員が死亡 長野・松本市の山中で「私的な訓練」参加",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjSjM3bHktUTNYNzFMcEZ0dkU4WTNSNm45MkNjUzE5TEJmQzBZblRyVG9sTXBaNEwySXNwRDI3cVNJbnd1TjFmQ3V6NzJEYVVuTU9LQlllRmVEWmY2VTBVZGQxQ1l0VlNkZXdwN1Z0R19XYldVYTgwWm1EVWhlckU?oc=5"
-    },
-    {
-      "time": "11:03",
-      "category": "科学",
-      "title": "【闘病】突然歩けなくなった原因は『若年性パーキンソン病』 目と鼻の先のコンビニに5分以上…（メディカルドック）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qa1pzYTNaUkhKVDdrYWdnSS01NThzMHRWb0F4SXNGb0dseXQ5MnZtajV2enB2cml5ZjRnS0pCRXBfU3huUXBseVdsUWVsNEhuNmY4bHhaTkFlbHRBdFJ0eVNUdndNb0FQVVVUT0dTcnBlZFJZRWhPOXJJMzRfelE?oc=5"
-    },
-    {
-      "time": "05:00",
-      "category": "総合",
-      "title": "強硬派でも現実的、イスラエル新首相・アイゼンコット氏…ガザは「外交的解決を優先」",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TTlJ2eHQ0Z0tuRHRDajVNLWI2cXhvOFdjZE1oNzk4VldFMk5XaV9IVGtsUmJQUUdWb0MyQmpjU0RzN0c2MmF6NlJ4Tm0zNXBONjFzWWF0WnZvYUt1azVseXNR?oc=5"
+      "title": "カメラがとらえた路上プロポーズ 札幌で台湾のカップル 「映画みたい」と世界が祝福",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XWDFXMmd5akJMODFTME9abVVEd1pjLW9qQ185bW9kc3Z1Ml9XUmtuNFhTVWRyUWlEdy1rWktQenVka1lFdEd0N0NvUEpHNmI1UGpPVnVuR2pFOXI3TVlhYmpoOVE4OUtzaEY3bFpLc3MyQQ?oc=5"
     }
   ]
 }
