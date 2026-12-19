@@ -1,78 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18 08:13",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 11:33",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "06:50",
-      "category": "国際",
-      "title": "中国が発表した台湾巡るトランプ氏発言「不正確な引用だ」…米国務省「我々の政策に変更はない」",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5acklXTlpBd0s5bENfUUx5RnFGdUV0YlZjM3hjU0lNMVNsdG5aT1RpazFjSnRNa19JbXZLZDJqM0VMbmE4N3Z5b2RnN3d2M3FOWmxxaXhYanlmNDRTeHdZOVh3?oc=5"
-    },
-    {
-      "time": "06:21",
-      "category": "経済",
-      "title": "米国株、ダウ続伸し1057ドル高 エヌビディアなどAI関連に買い ナスダック4%高",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jenI2bjRNcFJIZ25DcVlsNVIxbDNMZ1A5QmdOd3ROWGhXeVk1Q0NjN0FpX2V5a0VYai1iV2Nfb3lObzlCZEVlQkdWTTduOTQ5eVNJVmI1ODVjN1VXZ0V2YWNsSmNweXJ0UnU2OA?oc=5"
-    },
-    {
-      "time": "06:02",
-      "category": "経済",
-      "title": "記者予想が強気！四季報「新春号」今期営業利益“乖離率”TOP50 1位は“会社計画の1.5倍”を予想（東洋経済オンライン）",
+      "time": "10:09",
+      "category": "総合",
+      "title": "国連次期事務総長の年内選出断念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fZ2pqREd0MW94cW9TRmY2a3Y0SnQ5czdRLS1LbTN3R25rR0VVbVRqREJabS1CYl83ak5IVzEyMEI0MEtmZld3OVBxN1hzNTlNdEVnZXNtbmh6ZENqS1VOeDRSb0hZcGFSVWdXVXFVNG55bmhsVVV0UmZMMTQ4Sk0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iQVRxR1RZRTR3WHJEckhrTjQ3enJBWmdUNXV5U0hQVVA1aENiV2ZSRG96ai1IRVQyaU5ZeUdJVkRhS0lmb1loUU0tMEIxR1BU?oc=5"
     },
     {
-      "time": "05:26",
+      "time": "09:19",
       "category": "国際",
-      "title": "エプスタイン文書公開法成立、トランプ氏の拒否権覆す 共和議員も反旗",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQkhNTEtyV2FqejM3cHdQSTU1YjYxVWxQdjdGYWh1eTZ0ZmF0TGtYaVoyUm4wdlFYdDJxODBwQnFUVm5DaHFBUHJqQmZ3UUlGcWNwODVOT1MwWDlKS1NFRkdqQWFXTGxmcnpoag?oc=5"
+      "title": "トランプ氏の台湾発言、中国発表は「不正確」 米政策に変更なし（ＡＦＰ＝時事）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93WDNCczhVNTlOcWFPM3h6Y2NWa3FkUjdyQkxzMjA1a3A3OGY5VWEzMU9ILTBFQkNnUFVzcnk2WC1OQ25Ba0paN3kzLVhPUnpVZW9qbUhlMzFheTdZbHgxREp3U2NNUW5UcjRYUXZKZ255NnkzdDBUcHdIcUxlM1U?oc=5"
     },
     {
-      "time": "00:42",
+      "time": "09:06",
       "category": "経済",
-      "title": "米商務長官 公聴会出席 エヌビディア先端半導体う回輸出疑惑で",
+      "title": "日銀・植田総裁 引き続き利上げする考え（ABEMA TIMES）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTWpCM25DV2gtT01vV2Ewb0Uwa25zbXNTMEVManlubWxGcks4UEdpajhHQmRfVGlrWW1SVWw4eE1oT0twSWZmcDRqS2dtaG9vX1Q3bUVReGdRalZ0MTdsMVdzRDJDcU44T2lWUGdpSExKMGYybDktenc1MUNMN1E?oc=5"
+    },
+    {
+      "time": "09:00",
+      "category": "総合",
+      "title": "【速報中】北海道・別海町で震度5強 気象庁が「北海道・三陸沖 後発地震注意情報」発表 「特別な注意」は25日まで",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbmZOUUdXTk9DcUtMMUZGam9kNEJielVLTmVGNUxyckhZQU1iRlV5eHpMeFlkVlIwMGtnWXM0UTEtTGhjQkZZVEwycmJCUzA1Z0VLdi14dTZkY3lWenFiamVqTlhlNDVvQTBRLWhhUTRXZw?oc=5"
+    },
+    {
+      "time": "08:59",
+      "category": "経済",
+      "title": "地方税収の偏在是正、土壇場で決着 抵抗する都に「見返り」 税制改正",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQ2xtdWdMSzdYLUNXanowQzBMUkV4SnBFMUhwd1NUaHUxU24xT0JyZGdLMW9EVDZYVF9xaDE4a0RBeVpTcmxaVzQwMHBWaGFY?oc=5"
+    },
+    {
+      "time": "06:45",
+      "category": "総合",
+      "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
       "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wZENtYmo4SzFlNDk4VnJmM2hkZGs0Qk9NbW5JTkZqNVVyTG9XN0tfdVpVb0gwa280MUp3S3puSzk3OVgyMlQwTmdVbVZ6U25DbkgyUXhkMWFmSzZ1cFJj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGx5dHZ0TGtuVDhnVVh4NVFhcXk1YUt0S09KU2hiZEhXamZyZEVqUEtyNnlPVmNnbTRsemNKWFZVZHFYa1p2cGgyc29Hc0pSZk9vSVo1R2RvLVRxa0hV?oc=5"
     },
     {
-      "time": "12/17 23:55",
+      "time": "05:41",
       "category": "社会",
-      "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5"
+      "title": "週間天気予報 日曜日は関東平野部も雪の可能性 東京都心も段々と雪に",
+      "source": "ウェザーニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iZmlSbWUzVEd2TmFhZjZVYTRrV3lSS181bXhzdGNyaktkTUtHMHo4a0dqUGlSTGlTamVRQTBtc255ZDJmZUtlNUZXdkNrQlU0bklFRg?oc=5"
     },
     {
-      "time": "12/17 20:11",
+      "time": "05:00",
+      "category": "テック",
+      "title": "2020→2025年「人口流出」が深刻な街ランキングTOP500…国勢調査で判明した厳しい“日本の実態”（東洋経済オンライン）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeGdkTFJGZXM3NkpKa3JRRXhGdXYwVlhCTERKME9VbEtvN2QtcGQ1MlM5ZjFpRDlvb1BCcllxYURBdTJuSDhsWDFpVDV6aU1HZGlKYVJrSDREeHVkVWVXWWp0SUFsSGNGY2lhOGx3YW9oZUlTSjVxcGFpdXdvXzQ?oc=5"
+    },
+    {
+      "time": "02:14",
+      "category": "総合",
+      "title": "トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5"
+    },
+    {
+      "time": "12/18 16:21",
+      "category": "経済",
+      "title": "「強い経済」の実現と社会課題に対応令和9年度税制改正大綱が決定 | 政策 | ニュース",
+      "source": "自由民主党",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BMTVEaWJpX0NCSmlud1FKZzA4cWpkdmNNZEZoUmp2cVVyc3htcnMxd2VQOXdQSW1FMExsd3lVbndXWDZ4cm0tUVoya0VmeGI4aVFZT2tjOA?oc=5"
+    },
+    {
+      "time": "12/18 07:00",
+      "category": "テック",
+      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」（1/4 ページ）",
+      "source": "ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EMC1Tb3dNTUc0NmNQcm5faHRURHU3TTV0TnlJT3E2bmZoVF9aM3YzT2IwRTNPMnh4Z0xIbzZhRGdGOUY1bjI0Vkl6akcza0R2OUlRRGk1U3VUeGxWZEE5MHNLbFVJZTQtRVJ5bURWdDRzQQ?oc=5"
+    },
+    {
+      "time": "12/18 04:00",
       "category": "科学",
-      "title": "急増する発達障害の子に隠れた、“愛着障害”とは…「注意してもやめない子ども」の裏にある本当の気持ち（with online）",
+      "title": "空気中のCO2からプラスチック合成 理研と東大の研究チーム開発（毎日新聞）",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcWlNaWZCXzUteEs5c0R0TmNZX2ZQQlNXNHJSY3RQS2l5MFdlZ09RZVNXTUszTmFPYWRSYzNZWkp3VU0zQl9mNUNhaUU2dEZlZk5zV2dCXzI4ZkZUc3hPdktKeE92TTV4LUExMXNOLW1oM3QzWUExNnNqeUFWSzg?oc=5"
-    },
-    {
-      "time": "12/17 18:21",
-      "category": "社会",
-      "title": "20日夜～21日朝は東京都心で初雪か 関東で広く雪や雨 週明けの積雪に注意(気象予報士 石榑 亜紀子)",
-      "source": "tenki.jp",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OeDAzWUMzR3NyU1NTUDEwOG1DTFVWVXJtbl85V2h3UFBLN1hsellZVXlGdEJ1bU5xT3RNREVSbUtiMjhkbVQ5blU3UUpVRXlaX3RpTWhfTjlqV0FYdy1taEJSVVVlM3VienVneFBR?oc=5"
-    },
-    {
-      "time": "12/17 17:20",
-      "category": "テック",
-      "title": "AI利用？海外視察の写真“改ざん”消えた人物…議会事務局が認める 職員「自分の判断で画像を修正した」福岡県議会",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IT1dvbFRmNkJxc3BVbXZ0MEYwd0w4dHhPaVF3M2dpV3VkbGxRWTYxNnZzUWtmQVQ0ajJIb1dkYW8zeFI1ZFdUZU1xZnZNZVFNNmFqSElRTVZ1bWlaYnVoTmN4UXpCLTZLajM4NXg1YVQ4VE1lNHN0bW5CUlZCeFk?oc=5"
-    },
-    {
-      "time": "12/17 16:19",
-      "category": "テック",
-      "title": "国内大手バッファローが「外付けSSD」価格改定、最大60％の“値下げ”。珍しく朗報",
-      "source": "AUTOMATON",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wY0ZmR1JHN3V5U3dUaGRwSmJUMjkzRzBocnBuby16VjJPN1JDdy1GblVzaElaczBubWhNN3BFSkRzUWdFdXh2RmhTdWljZ2dycmFFeW52M3pLNlZ0cnJsd1owdXhLUTJ2TXFySA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5WGxUVEQwYVU5anptQVZXcHVZRVhjUkxtRUN2dTNGcGduLXNoYXA5OHVjWkthNktvdFNkbEU0ZUVZSHF3VmRnMk9zdkJsYTdIUlFfTHpXOWVPV2d2dUpDRHlKOER5QnlyZHI0UVMxQWV4MkxOOGMyOUU1djF2cGs?oc=5"
     }
   ]
 }
