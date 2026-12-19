@@ -1,92 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19 11:33",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 06:00",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "10:09",
-      "category": "総合",
-      "title": "国連次期事務総長の年内選出断念",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iQVRxR1RZRTR3WHJEckhrTjQ3enJBWmdUNXV5U0hQVVA1aENiV2ZSRG96ai1IRVQyaU5ZeUdJVkRhS0lmb1loUU0tMEIxR1BU?oc=5"
-    },
-    {
-      "time": "09:19",
-      "category": "国際",
-      "title": "トランプ氏の台湾発言、中国発表は「不正確」 米政策に変更なし（ＡＦＰ＝時事）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93WDNCczhVNTlOcWFPM3h6Y2NWa3FkUjdyQkxzMjA1a3A3OGY5VWEzMU9ILTBFQkNnUFVzcnk2WC1OQ25Ba0paN3kzLVhPUnpVZW9qbUhlMzFheTdZbHgxREp3U2NNUW5UcjRYUXZKZ255NnkzdDBUcHdIcUxlM1U?oc=5"
-    },
-    {
-      "time": "09:06",
-      "category": "経済",
-      "title": "日銀・植田総裁 引き続き利上げする考え（ABEMA TIMES）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTWpCM25DV2gtT01vV2Ewb0Uwa25zbXNTMEVManlubWxGcks4UEdpajhHQmRfVGlrWW1SVWw4eE1oT0twSWZmcDRqS2dtaG9vX1Q3bUVReGdRalZ0MTdsMVdzRDJDcU44T2lWUGdpSExKMGYybDktenc1MUNMN1E?oc=5"
-    },
-    {
-      "time": "09:00",
-      "category": "総合",
-      "title": "【速報中】北海道・別海町で震度5強 気象庁が「北海道・三陸沖 後発地震注意情報」発表 「特別な注意」は25日まで",
-      "source": "テレ朝NEWS",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbmZOUUdXTk9DcUtMMUZGam9kNEJielVLTmVGNUxyckhZQU1iRlV5eHpMeFlkVlIwMGtnWXM0UTEtTGhjQkZZVEwycmJCUzA1Z0VLdi14dTZkY3lWenFiamVqTlhlNDVvQTBRLWhhUTRXZw?oc=5"
-    },
-    {
-      "time": "08:59",
-      "category": "経済",
-      "title": "地方税収の偏在是正、土壇場で決着 抵抗する都に「見返り」 税制改正",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQ2xtdWdMSzdYLUNXanowQzBMUkV4SnBFMUhwd1NUaHUxU24xT0JyZGdLMW9EVDZYVF9xaDE4a0RBeVpTcmxaVzQwMHBWaGFY?oc=5"
-    },
-    {
-      "time": "06:45",
-      "category": "総合",
-      "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
-      "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGx5dHZ0TGtuVDhnVVh4NVFhcXk1YUt0S09KU2hiZEhXamZyZEVqUEtyNnlPVmNnbTRsemNKWFZVZHFYa1p2cGgyc29Hc0pSZk9vSVo1R2RvLVRxa0hV?oc=5"
-    },
-    {
-      "time": "05:41",
+      "time": "12/19 23:33",
       "category": "社会",
-      "title": "週間天気予報 日曜日は関東平野部も雪の可能性 東京都心も段々と雪に",
-      "source": "ウェザーニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iZmlSbWUzVEd2TmFhZjZVYTRrV3lSS181bXhzdGNyaktkTUtHMHo4a0dqUGlSTGlTamVRQTBtc255ZDJmZUtlNUZXdkNrQlU0bklFRg?oc=5"
-    },
-    {
-      "time": "05:00",
-      "category": "テック",
-      "title": "2020→2025年「人口流出」が深刻な街ランキングTOP500…国勢調査で判明した厳しい“日本の実態”（東洋経済オンライン）",
+      "title": "20日関東で積雪恐れ 路面凍結注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeGdkTFJGZXM3NkpKa3JRRXhGdXYwVlhCTERKME9VbEtvN2QtcGQ1MlM5ZjFpRDlvb1BCcllxYURBdTJuSDhsWDFpVDV6aU1HZGlKYVJrSDREeHVkVWVXWWp0SUFsSGNGY2lhOGx3YW9oZUlTSjVxcGFpdXdvXzQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vNERVdkgyVlhNOGRaSk5QYkw5blpFeGVOMnd4ZG1DYnZqbk9PQk1jdjRyaTVubUhqaU1BMjYtbXo4QkRqWTlrUF96eVJTb3kz?oc=5"
     },
     {
-      "time": "02:14",
+      "time": "12/19 22:54",
       "category": "総合",
-      "title": "トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定",
+      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXhnNDVaYUhiVDduU3JIVWwwYThjVVozTmtiU0FhOE1UWEZwWE5xMFA0YTBXWm0tbjkxaU83R295bWc1dzQzOFE4dzlsWldFZHN0S1hjNWxZNEhCLTFSZ3ZTNnJtS0pFaUVLVFdkOXZJUFB1Y0FkWTVJWEUwcnM?oc=5"
     },
     {
-      "time": "12/18 16:21",
-      "category": "経済",
-      "title": "「強い経済」の実現と社会課題に対応令和9年度税制改正大綱が決定 | 政策 | ニュース",
-      "source": "自由民主党",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BMTVEaWJpX0NCSmlud1FKZzA4cWpkdmNNZEZoUmp2cVVyc3htcnMxd2VQOXdQSW1FMExsd3lVbndXWDZ4cm0tUVoya0VmeGI4aVFZT2tjOA?oc=5"
-    },
-    {
-      "time": "12/18 07:00",
+      "time": "12/19 22:34",
       "category": "テック",
-      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」（1/4 ページ）",
-      "source": "ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EMC1Tb3dNTUc0NmNQcm5faHRURHU3TTV0TnlJT3E2bmZoVF9aM3YzT2IwRTNPMnh4Z0xIbzZhRGdGOUY1bjI0Vkl6akcza0R2OUlRRGk1U3VUeGxWZEE5MHNLbFVJZTQtRVJ5bURWdDRzQQ?oc=5"
+      "title": "【速報】逮捕の元自衛官のスマホに過去の“私的訓練動画”（日テレNEWS NNN）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1famJMaE43RzhfRGZKVXFUekxMZVA4R2U1eE02QWhtXzJlbEo4OUd1N2N0Y3l6Zzk4a2pHMnAtc3RSZDQwLUtjejZUU0NTWmhYNExfME9KSlJjSm9ILTJSQnVEeDZvNXdVQjg2R1pWWHI0eDFqVGdDalkyckdNdU0?oc=5"
     },
     {
-      "time": "12/18 04:00",
-      "category": "科学",
-      "title": "空気中のCO2からプラスチック合成 理研と東大の研究チーム開発（毎日新聞）",
+      "time": "12/19 20:45",
+      "category": "経済",
+      "title": "米禁輸リスト掲載のユビタス「重く受け止め」 社内調査に着手",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mSWh1aXhuemhBLWZnVmxIbk5kWFJJTF9ZbjhsSXVtejBTdXJMUFVsYVNzUmN0ZXFHOGtqRE53UGhXNmo2RTVhd1p3MDlUM2JMaU5XVTV0bnRWNDFnNEV1d2cyT3NjbkFUTEhkSA?oc=5"
+    },
+    {
+      "time": "12/19 20:22",
+      "category": "テック",
+      "title": "AI利用料が増大 企業の悩みの種に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5WGxUVEQwYVU5anptQVZXcHVZRVhjUkxtRUN2dTNGcGduLXNoYXA5OHVjWkthNktvdFNkbEU0ZUVZSHF3VmRnMk9zdkJsYTdIUlFfTHpXOWVPV2d2dUpDRHlKOER5QnlyZHI0UVMxQWV4MkxOOGMyOUU1djF2cGs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iWkdPdjV2blhkUExmVTAtNGhCWmFQNnJBejJVVmVIMFZxVXQzTmxzNjBfX0s3aEU1UUt6RGw0WXQ4NDZyNjlzT25Pbm9JbVlM?oc=5"
+    },
+    {
+      "time": "12/19 20:15",
+      "category": "総合",
+      "title": "車の下敷きで女性死亡、女児は穴に転落 大阪・岸和田",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zMmpQWEJma3JUcUxrR0NNUDNEQ0dQWmRwYnowUWhFSkVMRWcxWUpMZUxYQzlGbHZnR2ozOEtlTDlreFRiMUF5LWxsMG1FcGkycGZIS0c2YlFYbXhKX1lZYnZ1VFp5VHJfVlVjSA?oc=5"
+    },
+    {
+      "time": "12/19 19:58",
+      "category": "総合",
+      "title": "北海道震度5強、太平洋プレート内で発生 巨大地震の切迫状況「変化はない」と専門家",
+      "source": "産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3a0VFQkN4M0NwWnZBN2tudGRNRUY5RjVwcTRSeUo2cHo2S3VtQnZSX01mWC03U0ZOWFB2ejFibTRoRjg0aHdMVmNqVVhjZ3VOajhKY0Nwc3FQcFhnUVRnZ24zX25NNTNSZ3l6emRFMkp1Y3pFbFE?oc=5"
+    },
+    {
+      "time": "12/19 19:19",
+      "category": "総合",
+      "title": "首都圏など 20日からの雪の見通しに伴う交通機関への影響は",
+      "source": "NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMNTRraUhzTWdrcS1zR0NURkZVNGVjMXd3Rk1LVEdhQUkyQ2dlQkFXVjEyMFdUTS0zOFVHTWgyMU5OZWVHYVBWdV94S25FX0l1bHhVVzNpMHh2OXdHTjFB?oc=5"
+    },
+    {
+      "time": "12/19 18:12",
+      "category": "国際",
+      "title": "国連事務総長選、史上初の事態 譲らぬ米国とロシアの思惑",
+      "source": "毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CUXlqRzZUcmhuMWM0VmdjS1BwXzV0dDRUSkM3aFBIUlo1aVYyQ29sY2E3SUxZclFIRlYtVU1RTGpsZUVjRmgwdVdEb1dZYlF1WElXSFpXM3dtbWpMajZ1RWdhYVVwdERQ?oc=5"
+    },
+    {
+      "time": "12/19 18:01",
+      "category": "経済",
+      "title": "12月21日から政策金利は1.5％程度へ。変動金利・3000万円の住宅ローンは0.5％上がると月々の返済がいくら増える？（LIMO）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFZxYTJJZXd4ZWlYc0VOeEZpQl80Qnk2QU4ySlNzNTkxS0M1QWhnZXI5R3ZvSGNvZVNIV2FJN19ja01XalZXNEJmeE9SeGpDZzRTeE9OZGIwTjJ6UzZtVFhOOFdseWdxLUV3Nkd1UGttNVZkRFpwV1NTb2JxTHcyR2JGX1JnTnFG?oc=5"
+    },
+    {
+      "time": "12/19 14:33",
+      "category": "国際",
+      "title": "トランプ氏はもう怖くない 拒否権行使は「政治的ハラキリ」、弱まる党内支配力（ＡＦＰ＝時事）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV0NPOVp4THJla3NhaEloQzZYcVVlYUxKVXZlOEswWF9SR1lYaDJYVXJwV0VyS3NxVUwyVmt2RDhEVUZzd3RfNHJUZVA1cHh1STU2Nkc0NkxITFd0Rk0zc0VIX0laTU1uaFBXMkkyNV9xN1RBVWdGSHB5dlkxTWhwR2l3d3NDdF9i?oc=5"
+    },
+    {
+      "time": "12/19 05:00",
+      "category": "経済",
+      "title": "金利引き上げ、家計へのプラス効果は「６０代以上」で大きく…３メガバンクの普通預金は年０・６％に",
+      "source": "読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xcEVRUE5IYWdsc2JUcVh6ZjFQc1FUbHd5RmVuTUVHWUtGUjZwaFBzaU1ZUldCQWxQY0lpWGg4LU0wX0NwOHZZRHl3UjctZWRXdlVFLVEydUU2UElIQWxJV0Z4VEw?oc=5"
     }
   ]
 }
