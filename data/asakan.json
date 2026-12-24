@@ -1,33 +1,24 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-13",
+  "date": "2026-12-25",
   "items": [
     {
-      "time": "13:16",
+      "time": "07:17",
       "category": "知っておくこと",
-      "title": "弥生「スマート証憑管理」がPFU「ScanSnap Cloud」と連携開始",
-      "source": "yayoi-kk.co.jp",
-      "url": "https://www.yayoi-kk.co.jp/company/pressrelease/detail.20261210/",
-      "teaser": "移行元の弥生が証憑管理を強化——MF側との機能差を比較しておく材料になる",
-      "thumb": "https://www.yayoi-kk.co.jp/content/dam/yayoi-corp/img/gtop_og.png"
+      "title": "ASBJ、電子決済手段（ステーブルコイン等）の会計処理に関する実務対応報告を公表議決",
+      "source": "tkc.jp",
+      "url": "https://tkc.jp/consolidate/tkc_express/2026/12/202612_14523",
+      "teaser": "Big4面接で「直近の会計基準動向」を聞かれた時に、制度が実際に動いた具体例として使える。",
+      "thumb": "https://www.tkc.jp/media_library/images/facebook_tkc_thumbnail.jpg"
     },
     {
-      "time": "13:16",
-      "category": "知っておくこと",
-      "title": "freeeカード決済データ分析：AIサービスへの支払いが約6.3倍",
-      "source": "corp.freee.co.jp",
-      "url": "https://corp.freee.co.jp/news/20261210_freeecard_survey.html",
-      "teaser": "法人カード実データでAI投資が1年で6.3倍——Big4面接で聞かれる企業のAI活用動向に使える具体的な数字",
-      "thumb": "https://corp.freee.co.jp/img/ogp-freee.png"
-    },
-    {
-      "time": "13:16",
+      "time": "07:17",
       "category": "AI企業ウォッチ",
-      "title": "Claude PlatformがManaged AgentsのCustom Toolsに権限ポリシーを追加",
-      "source": "platform.claude.com",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "teaser": "Managed Agentsのcustom toolsに権限ポリシー(auto/always_ask)が追加——自作エージェントの権限設計を見直す材料になる",
-      "thumb": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5"
+      "title": "Googleが Gemini Helium を一般提供開始",
+      "source": "aistudio.google.com",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "teaser": "同時にLive Duplex・Decision 2も公開され、Gemini APIのエージェント/音声対話系機能が一気に拡充された回。",
+      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
     }
   ]
 }
