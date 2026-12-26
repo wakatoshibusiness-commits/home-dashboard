@@ -1,24 +1,33 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "time": "07:17",
-      "category": "知っておくこと",
-      "title": "ASBJ、電子決済手段（ステーブルコイン等）の会計処理に関する実務対応報告を公表議決",
-      "source": "tkc.jp",
-      "url": "https://tkc.jp/consolidate/tkc_express/2026/12/202612_14523",
-      "teaser": "Big4面接で「直近の会計基準動向」を聞かれた時に、制度が実際に動いた具体例として使える。",
-      "thumb": "https://www.tkc.jp/media_library/images/facebook_tkc_thumbnail.jpg"
+      "time": "11:51",
+      "category": "AI企業ウォッチ",
+      "title": "Anthropicが Claude Opus 5.6 / Sonnet 5.6 を発表",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "teaser": "Opus 5.6は安全対策強化のため一般提供が遅れ、生物・サイバー・暗号・LLM事前学習に関わる一部要求は分類器で前世代モデルへ振り分け。FDE業務で使うモデルを選ぶ際、しばらくはSonnet系が無難という判断材料になる。",
+      "thumb": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
     },
     {
-      "time": "07:17",
+      "time": "11:51",
       "category": "AI企業ウォッチ",
-      "title": "Googleが Gemini Helium を一般提供開始",
-      "source": "aistudio.google.com",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "teaser": "同時にLive Duplex・Decision 2も公開され、Gemini APIのエージェント/音声対話系機能が一気に拡充された回。",
-      "thumb": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
+      "title": "Claude Platformが Resumable Messages（ベータ）を公開",
+      "source": "platform.claude.com",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "teaser": "応答がmax_tokensやサーバータイムアウトで止まっても、24時間以内なら再開トークンで同じアシスタントターンを複数リクエストに跨いで継続できる。自作の自動化ツールで長時間処理が切れた時の失敗ハンドリングを簡素化できる仕組み。",
+      "thumb": "https://platform.claude.com/web-api/og/docs/en/build-with-claude/resumption?design-rev=5"
+    },
+    {
+      "time": "11:51",
+      "category": "AI企業ウォッチ",
+      "title": "OpenAIが ChatGPT for Financial Services をGPT-6.3 Astraベースに更新",
+      "source": "openai.com",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "teaser": "LSEG I/B/E/Sのコンセンサス予想やGrataの非上場企業データを組み込み、Excel/Word/PowerPointアドインも強化。金融機関特化AIの動きとして、Big4面接のFinance DX話のネタになる。",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill"
     }
   ]
 }
