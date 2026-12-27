@@ -1,24 +1,42 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "time": "13:39",
+      "time": "06:03",
       "category": "知っておくこと",
-      "title": "freeeがAI開発ラボを子会社化、中小企業向け業務システムの個別開発・AI研修/コンサルを提供",
-      "source": "cloud.watch.impress.co.jp",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2166896.html",
-      "teaser": "freeeがカスタム開発まで内製化し始めている最新の差別化点。MFの標準化・顧客自走寄りとの対比が描ける。",
-      "thumb": "https://cloud.watch.impress.co.jp/img/clw/list/2166/896/04.jpg"
+      "title": "後発事象の会計基準改正、府令として正式施行",
+      "source": "fsa.go.jp",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225.html",
+      "teaser": "後発事象に関する会計基準等の改正を反映した内閣府令が12/25付で公布・施行。マスタ移行先のクライアントで決算整理の開示実務が変わるタイミング。",
+      "thumb": "https://www.fsa.go.jp/images/title_j_t.png"
     },
     {
-      "time": "13:39",
+      "time": "06:03",
+      "category": "知っておくこと",
+      "title": "同じ後発事象まわり、次の改正案のパブコメが始動",
+      "source": "fsa.go.jp",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261221.html",
+      "teaser": "企業会計基準第41号「後発事象に関する会計基準」等を受けた次の改正案について、金融庁がパブコメを開始（締切2027/1/22）。",
+      "thumb": "https://www.fsa.go.jp/images/title_j_t.png"
+    },
+    {
+      "time": "06:03",
       "category": "AI企業ウォッチ",
-      "title": "OpenAIが先進モデルへの早期アクセスプログラム「Voyager」を発表(初弾はGPT-Ada)",
-      "source": "openai.com",
-      "url": "https://openai.com/index/voyager/",
-      "teaser": "一般提供前のフロンティアモデルを審査制で少数企業に先出しする枠組み。Claude側の同種施策の有無を確認する価値がある。",
-      "thumb": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+      "title": "Claude Conjectures",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/conjectures",
+      "teaser": "AnthropicがClaudeで生成した生物学の仮説数万件から数百件を厳選公開、研究助成も開始（最大1億ドル）。",
+      "thumb": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+    },
+    {
+      "time": "06:03",
+      "category": "AI企業ウォッチ",
+      "title": "Gemini Decision 2",
+      "source": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "teaser": "Googleが判定特化モデル「Gemini Decision 2」を発表。判定ベンチマークで首位タイ、低遅延・低コスト。",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
     }
   ]
 }

@@ -1,92 +1,92 @@
 {
   "edition": "総合",
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27 13:40",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 06:04",
   "source": "Google ニュース RSS",
   "items": [
     {
-      "time": "12:47",
-      "category": "社会",
-      "title": "北海道岩内町の新聞販売店で火災、周辺の５棟にも延焼…２人の遺体を発見・計５人の行方不明",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Pd2xuQVBQelFBVVBzUllBTGtxM3Y4M0FrN0FNVlR6M2U3UzN0ZExMc0dKVWVyUWlSdVFaYmxBMTlUdXBYTEI0NW9rV0xOdjlRVllPOHFhd0lONlg2NXJZYUN3OUtJbk5OalJRekVLTjJxQQ?oc=5"
-    },
-    {
-      "time": "11:41",
+      "time": "01:35",
       "category": "総合",
-      "title": "「火事で逃げ遅れ6人いる」 岩内町で5棟が全焼 焼け跡から２人の遺体発見、ほかにも逃げ遅れか 北海道",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzYVNtcEhyNFVyOG1nT3o2b0tDRFZ6N3EzUWRxSHJfc2dhM2MyWDE3S1dSUHctVmxlNmRlLXJLellKaUxmTXNUaDl0dGxMYTVP?oc=5"
-    },
-    {
-      "time": "11:09",
-      "category": "総合",
-      "title": "バスがマンションに突っ込む 神戸",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rbC1fSmF4QWE3cVdXcnVxUUdhSFlSYUVqYmkwLUZfeXlKVlg0aUhkeVJyd1RWaDZsb1NHNWRBRHZaWEk4S0Z5QWRJb1kyZ1F3?oc=5"
-    },
-    {
-      "time": "11:00",
-      "category": "経済",
-      "title": "セブンイレブン、サイネージ1.7万店に倍増 店内広告を収益源に育成",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aNDFhQmVZb1ZwMGpNVmR0QzN3R0ZLaUU2YndTSEk2UUJEYzAxR3JXdTFBeXZsM3h5UjRtWURoTFgxRlBGN09QYkNoTzhNUFo2OGlJbjFneUhYcXJBbFdYMHMxV21CdEYwQmk5Vw?oc=5"
-    },
-    {
-      "time": "09:43",
-      "category": "国際",
-      "title": "領空侵犯疑いはロシア軍輸送機 フィンランド沖で2分間 ミサイル撃墜されたばかり",
-      "source": "産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsVEhNczM4QVl5aTJmTXlwWWpMZ21Ja0pEcEw1Qk9mcGhPR19abmRMVjZONUNmSGVpa3hVU0JGUUI3QlZFNEdGUWw3eW84bUlVemNLNHBkOVVDZUZZUmVydW53bEo1OWwzMzhBOUFEOUdLckNidlE?oc=5"
-    },
-    {
-      "time": "09:05",
-      "category": "国際",
-      "title": "露が大規模攻撃準備か ウ側が警告",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04VzVTQVhNdDJxLXNDMkdINGZlOWxZWWlDVTdnckxZdnBwM1QwZks2VVJBVzN1QTd5RzB2ZUdlb013TzkwZm9sTm1xSlJiSDA1?oc=5"
-    },
-    {
-      "time": "08:41",
-      "category": "社会",
-      "title": "27日も日本海側を中心に積雪増加 北陸は警報級の大雪も スリップ事故などに注意(気象予報士 柴本 愛沙)",
-      "source": "tenki.jp",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DWm1OTEhjSGVMVjUzdG5PYWlZdkpsZkRrQlBOVmNqM2U2WjRYNlRvUG9zVk96TklseXdlZElCLUhiY2pwRm1na3lzbjgxdWNUTTRsNHEtUzJ0WkJWMzVHRm11M01iakVpaEl6ODJR?oc=5"
-    },
-    {
-      "time": "07:37",
-      "category": "総合",
-      "title": "【大雪】交通影響 北海道や関西の鉄道 運休や遅れ続く",
+      "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
       "source": "NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MM3pXdzJ4ZkNZc2dtSHNGenhSVG04WkdQTWV4NFRwcEdjbWVpZE1US2paZVA4MG1rLW9lT281dGJzWlcwMGZZMUlWSlZGUWpWUE12d3VjZzJtdmNDWVpV?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbTBOeGFObUR6RjJfVmlrSDRaUU1kdktobEI0SDJ6Y2FWMmFycnBfTzMyZFBUN2toQmprU0M5UGJyZDJkdldXVlcybWJEdFJWUDkzV2RCSHJqMzlZd3Y4?oc=5"
     },
     {
-      "time": "01:19",
-      "category": "経済",
-      "title": "ドンキ“不正ポイント”で商品詐取か 高級ウイスキーなど購入 中国人逮捕（FNNプライムオンライン（フジテレビ系））",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjUDI0NVhDbHNGSWN6OXMzYVFoRWFGV3p5aks1MUVvUTk1ckI3NEp6VVFVeER4RU5Oc0hKZjdER01MTDZQWUQ5RFlQT3B1ek11SGdfSmM1ZnNlQVR3VWwzWldkZ2J6NnBWN1pySUVPTk45VXhfZzRjWlBBdVJwYjA?oc=5"
-    },
-    {
-      "time": "12/26 23:46",
+      "time": "00:35",
       "category": "総合",
-      "title": "「クリスマス停戦」終了１時間後、キーウにミサイル攻撃…険しい和平実現の道のり",
-      "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SSTJKOVotNHJQVWR2eW5HVDBRcy1hUVc3LU44Zzg4VjJCTXJrUXBfV0dxMWRpZVcwaXpFa05ESFpRbTlfRUktdzhTQXZTQ3h4c05Db3VMMUlnOFhSNnAzTmFR?oc=5"
+      "title": "宮崎知事に東国原氏返り咲き 現職破り、１６年ぶり",
+      "source": "時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYWEybXV0Mk11SnhzNUl4X1FlU3BPcHlSSU9zV0NGQkVYU3FxaWVlRFI4QUh2X21tRlI3dThEam5mTF9RbHhraGdxSFZUUms5a2RzNEZMLWhRYjVHQXM5bDRxRQ?oc=5"
     },
     {
-      "time": "12/26 19:21",
-      "category": "科学",
-      "title": "真木よう子、学歴コンプレックスを明かす「今は数学と物理を勉強してる」",
-      "source": "TRILL",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfZ2ZOSHRmTjk2QjlqenRTaWJCVWVYWGlZbXZPTThPa2ZqaEYweUpIOHhmYUpCelNWckdPRUhtZE5jZF80NVBBbm1vN0ZNUjA?oc=5"
+      "time": "12/27 23:15",
+      "category": "社会",
+      "title": "【速報】宮崎県知事選の開票作業終了 東国原氏が30万票超える",
+      "source": "FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RTXlfU01yQTRVSnl5OEF2UzYxdXVZakVRMnVxTGJOSHhpSEE0d1JLRjAtdVQzR0dHcGxwbndta3gzQlNPbnNoZUZnYW9LUQ?oc=5"
     },
     {
-      "time": "12/26 14:50",
+      "time": "12/27 22:41",
       "category": "経済",
-      "title": "脱線事故の京成押上線、３日ぶりに全線で運転再開…直通する都営浅草線も再開",
+      "title": "三井住友FG 印大手銀の買収検討",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RX2tIdjdOWTVlcDR1VGxHMlFHN25QSnJMTTVXUUNBZlo4dXBUM08yX01rN3p0S2NLNzZ4MUFZaDVGalBnRHpsVVJ0SVJxM3pC?oc=5"
+    },
+    {
+      "time": "12/27 21:22",
+      "category": "総合",
+      "title": "北海道岩内町の新聞販売店火災、現場から４人の遺体…住人５人と連絡取れず",
       "source": "読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nT3duX1NiRUhqY0FkNVVVOXVQdnF4QnR2S0tuVlVvQ3dRQXdaMExoM2tDZm1scXl2YXZWSFoyMEU5cUFaYXJCeGhaNU9QNEUwQjNqR2lxRWY4YWJTZ241M2c0Vk9jeEN5cDRYTEpQNThXZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wdXNLa0NGRnBEYVVnQmpkaEtCbllaU0JYeVhXOHhlZTQ4b1R1ZjBuNXdWeFBjZHNINm1ITlpLc3RUYUduV1lrQ0VmdVlPS0c0dW9JOEY2Vm1kX3RGLUM4UDF3ZWZjOFYzbEpnU2xaOTEyUQ?oc=5"
+    },
+    {
+      "time": "12/27 20:24",
+      "category": "国際",
+      "title": "反政権デモ100人拘束 ネタニヤフ氏が抗議呼び掛け イスラエル（時事通信）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUlpSVnZ3dTRSV3dkYjRySXVYZVpPSjNwNjNsQUF1bEpnU2RZTC1VcS1DekQ2Vy0xM0NtZnY0WnFkck5iOXh6X0p2WkVKaHc0ZGJZbjZLZlZxZ2lqUTlkVm5pQlRYWGxPSHlDT3hoOFpOanZMWkFld1FoWnlQRG8?oc=5"
+    },
+    {
+      "time": "12/27 14:43",
+      "category": "総合",
+      "title": "｢記憶にない｣を連発 県議会百条委員会証人尋問 自民党幹部“5人衆”の県議が出頭 ドバイで豪遊？ シャンパン･ワインに62万円 【福岡発】",
+      "source": "FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFdkFXa3otYmtRdGVFS05CLWVmSTJCOXp5TlJlTVNSbnZYdEVzYTV4eWtyS3EtSUtlS3MyYWNwbWVQVTB2TGMtdlpLdmlTdw?oc=5"
+    },
+    {
+      "time": "12/27 13:06",
+      "category": "経済",
+      "title": "高市総理“肝いり”「積極財政」で過去最大150兆円超の来年度予算案…防衛費は13兆円突破 新たな「投資枠」にも13兆円 食料品の減税財源は【サンデーモーニング】（TBS NEWS DIG Powered by JNN）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTXFral9Ua2ZsMHJCLVdIbF9HWEZrbHJ4dnd1VS1TRVduYkVaOFpmMnBlaEloMjg0dEhlOFhqNFNYbDM2RFdWT01sYjFhenFROWFJd1BFbllvb1YwdXAwT2tRaFpKY3o0R1E3YmwtcW9veWMtN2Q4VWwwVzVmSFE?oc=5"
+    },
+    {
+      "time": "12/27 12:12",
+      "category": "科学",
+      "title": "【地球に最も近いブラックホールを新たに発見か】約420光年先に潜む、太陽の約9倍の質量を持つ謎の天体",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0EtTmVRS3dIYnRXZ050RHB2a0l3Mmxxckh2dlVjcVduVURraDBiTE9vSngwd1pZUFplaktYcEt0OElJUGl2RjVnRTc5N1BXaVoxWGQ1ZXZ0VHlxY29nVFN4VnBBVGVldUtGa2UyZUxYX01CRDFodkw0ZW8ydUdkUGNqRm5WTFpB?oc=5"
+    },
+    {
+      "time": "12/27 12:00",
+      "category": "テック",
+      "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心（読売新聞オンライン）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yVUo5ZVFXX01ZYWVEOTN2WERDRXBCZW1mVjJPVXVJTFNzOUk3c0ZjWHZRbE9NeXpRU3lCUlRyTTJiaThpNlJEeG1vQ1NZM3dOZElLa3NFQjhBQldXNU9JMTd5VUNLcldLUmlsem1fNVJtazBFX0Q0UVM1ejhTdG8?oc=5"
+    },
+    {
+      "time": "12/27 10:00",
+      "category": "テック",
+      "title": "「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態 複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」（関西テレビ）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VWjNMOUxndzUtdXJ0TVpOS00yRlpCbXlSVDJvaVF4cDZkc29qMU1yZTRhOGZUeHNxaklBZFN5QmRBaktPdlNWWE9vSTBQd0RKRTAyTDR4VE51MnJnbnQwUm9nem5DM2FGUXk3aGVBcENnNzhOM3pKdkVDWFlpcm8?oc=5"
+    },
+    {
+      "time": "12/27 09:46",
+      "category": "国際",
+      "title": "ロシア、ウクライナへ大規模攻撃準備 年末停戦前とゼレンスキー氏主張",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVDJGVHBCNnVjbTBXRjZNMVNqTThVNnNsbUhUOVN2VnNuTFRNUmh2YnRlQmpHS1dLVHBDUHlIU0FqWW13OXhiOG9ZTzdfaFVXUjd6U2V4OU1qRlJJSmY5cUQzOEFaQjZOS3VPZg?oc=5"
     }
   ]
 }
