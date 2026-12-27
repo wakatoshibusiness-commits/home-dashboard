@@ -1,33 +1,24 @@
 {
   "edition": "朝刊",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "time": "11:51",
-      "category": "AI企業ウォッチ",
-      "title": "Anthropicが Claude Opus 5.6 / Sonnet 5.6 を発表",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "teaser": "Opus 5.6は安全対策強化のため一般提供が遅れ、生物・サイバー・暗号・LLM事前学習に関わる一部要求は分類器で前世代モデルへ振り分け。FDE業務で使うモデルを選ぶ際、しばらくはSonnet系が無難という判断材料になる。",
-      "thumb": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+      "time": "13:39",
+      "category": "知っておくこと",
+      "title": "freeeがAI開発ラボを子会社化、中小企業向け業務システムの個別開発・AI研修/コンサルを提供",
+      "source": "cloud.watch.impress.co.jp",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2166896.html",
+      "teaser": "freeeがカスタム開発まで内製化し始めている最新の差別化点。MFの標準化・顧客自走寄りとの対比が描ける。",
+      "thumb": "https://cloud.watch.impress.co.jp/img/clw/list/2166/896/04.jpg"
     },
     {
-      "time": "11:51",
+      "time": "13:39",
       "category": "AI企業ウォッチ",
-      "title": "Claude Platformが Resumable Messages（ベータ）を公開",
-      "source": "platform.claude.com",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
-      "teaser": "応答がmax_tokensやサーバータイムアウトで止まっても、24時間以内なら再開トークンで同じアシスタントターンを複数リクエストに跨いで継続できる。自作の自動化ツールで長時間処理が切れた時の失敗ハンドリングを簡素化できる仕組み。",
-      "thumb": "https://platform.claude.com/web-api/og/docs/en/build-with-claude/resumption?design-rev=5"
-    },
-    {
-      "time": "11:51",
-      "category": "AI企業ウォッチ",
-      "title": "OpenAIが ChatGPT for Financial Services をGPT-6.3 Astraベースに更新",
+      "title": "OpenAIが先進モデルへの早期アクセスプログラム「Voyager」を発表(初弾はGPT-Ada)",
       "source": "openai.com",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
-      "teaser": "LSEG I/B/E/Sのコンセンサス予想やGrataの非上場企業データを組み込み、Excel/Word/PowerPointアドインも強化。金融機関特化AIの動きとして、Big4面接のFinance DX話のネタになる。",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill"
+      "url": "https://openai.com/index/voyager/",
+      "teaser": "一般提供前のフロンティアモデルを審査制で少数企業に先出しする枠組み。Claude側の同種施策の有無を確認する価値がある。",
+      "thumb": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
     }
   ]
 }
